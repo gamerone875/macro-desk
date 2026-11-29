@@ -1,5 +1,109 @@
 [
   {
+    "id": "dZKohph6YYs",
+    "title": "Busiest Weekend For Holiday Shopping",
+    "channel": "Bloomberg Television",
+    "published": "2026-11-28T16:15:28Z",
+    "live": "none",
+    "minutes": 96.5,
+    "thumbnail": "https://i.ytimg.com/vi/dZKohph6YYs/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=dZKohph6YYs",
+    "notes": {
+      "headline": "Holiday spending remains resilient as AI trade and defense tech growth drive market sentiment",
+      "summary": "Holiday shopping is showing resilience with record online sales and high travel demand, despite inflationary pressures and rising costs. Markets are experiencing a risk-on environment fueled by a rebound in AI-related equities and strong performance in the Nasdaq 100 and S&P 500. Meanwhile, the growing integration of Silicon Valley firms into the US defense and intelligence sectors is creating new regulatory challenges and national security considerations.",
+      "key_takeaways": [
+        "Online holiday sales are expected to outpace in-store growth by up to 4x, with Thanksgiving online spending hitting a record $7.1 billion.",
+        "Air travel demand is hitting a 16-year high despite rising fuel costs and higher airfares.",
+        "Nasdaq 100 and S&P 500 posted significant gains, with the S&P 500 marking its best week since April 2025.",
+        "Silicon Valley firms are increasingly critical to US defense, creating a 'valley of death' for traditional government oversight.",
+        "Big-box retailers like Walmart are gaining market share by prioritizing value and convenience for consumers.",
+        "Federal regulators closed Indiana-based United Fidelity Bank, marking the largest US bank collapse in two years."
+      ],
+      "macro": [
+        "Steady employment and wage growth are supporting consumer spending.",
+        "Geopolitical tensions persist, including US military action in the Middle East and competition with China over semiconductor technology.",
+        "The US government faces a lack of expertise in regulating advanced technology firms that are now critical to national security.",
+        "Rising costs for fuel and heating are creating a challenging environment for consumer budgets."
+      ],
+      "priced_in": [
+        "Market expectations for strong holiday sales despite inflationary headwinds.",
+        "Continued strong demand for travel despite higher prices.",
+        "Risk-on sentiment driven by a rebound in AI-related equities."
+      ],
+      "fundamentals": [
+        "AI sector demand remains robust, evidenced by Nvidia chip demand in China and Anthropic's share rebound.",
+        "Airlines are increasing fees to offset rising fuel costs.",
+        "Defense tech is shifting from traditional contractors to Silicon Valley startups.",
+        "Hotel prices remain elevated due to strong business and group travel demand."
+      ],
+      "assets": [
+        {
+          "asset": "S&P 500",
+          "bias": "bullish",
+          "view": "Resilient consumer spending and strong employment support a positive outlook for retail-exposed equities.",
+          "source": "Poonam Goyal, Bloomberg Intelligence"
+        },
+        {
+          "asset": "Nasdaq 100",
+          "bias": "bullish",
+          "view": "The index rose 2.6% on Friday, driven by a rebound in AI-related trading.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Other: Travel",
+          "bias": "bullish",
+          "view": "Travel demand is hitting a 16-year high despite higher costs.",
+          "source": "Katy Nastro, Flighty"
+        },
+        {
+          "asset": "Other: Defense Tech Sector",
+          "bias": "mixed",
+          "view": "The sector is experiencing a significant shift in power and regulatory challenges, creating uncertainty for long-term stability.",
+          "source": "Sharon Weinberger, Bulletin of the Atomic Scientists"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Poonam Goyal",
+          "role": "Senior Retail Analyst, Bloomberg Intelligence",
+          "key_view": "Holiday sales are expected to rise, driven by volume and inflation, with online channels leading growth."
+        },
+        {
+          "name": "Sharon Weinberger",
+          "role": "Editor-in-Chief, Bulletin of the Atomic Scientists",
+          "key_view": "The US government is struggling to regulate the private tech companies that are now critical to national security."
+        },
+        {
+          "name": "Katy Nastro",
+          "role": "Aviation and Travel Correspondent, Flighty",
+          "key_view": "Travel demand is resilient despite higher fuel costs and fees, but travelers should be prepared for disruptions."
+        },
+        {
+          "name": "Jody Lurie",
+          "role": "Senior Credit Analyst, Bloomberg Intelligence",
+          "key_view": "Business and group travel are keeping hotel prices high, while theme parks struggle with weather and international demand."
+        },
+        {
+          "name": "Julie Barber",
+          "role": "Chief Merchant, Walmart",
+          "key_view": "Consumers are being thoughtful about spending but remain resilient, with strong demand for value and essentials."
+        }
+      ],
+      "catalysts": [
+        "Black Friday and Cyber Monday sales data",
+        "Upcoming DOT rule changes in February regarding flight delays",
+        "Ongoing developments in AI sector performance",
+        "Further updates on US regional bank stability"
+      ],
+      "sentiment": "risk-on",
+      "covered_minutes": 96,
+      "partial": false
+    },
+    "model": "gemini-3.1-flash-lite",
+    "manual": true,
+    "processed_at": "2026-11-29T15:53:19Z"
+  },
+  {
     "id": "nBYglso_e4I",
     "title": "Bloomberg Surveillance 11/27/2026",
     "channel": "Bloomberg Television",

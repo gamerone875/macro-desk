@@ -1,46 +1,44 @@
 {
-  "narrative": "Markets are currently exhibiting a risk-on sentiment driven by resilient consumer spending and a robust AI-led tech rally. Despite this optimism, investors are grappling with a hawkish Federal Reserve that may hike rates due to re-accelerating labor market data. Geopolitical tensions, particularly in the Middle East and concerns over US-China trade friction, continue to provide a floor for energy prices and safe-haven assets. The US dollar remains strong, benefiting from both economic resilience and its status as a safe haven. Overall, the market is balancing long-term AI growth potential against the immediate headwinds of potential tariffs and inflationary pressures.",
+  "narrative": "The market is currently in a risk-on regime, driven by resilient consumer spending and a powerful rebound in AI-related equities. Despite concerns over labor market re-acceleration and potential Fed rate hikes, investors are actively buying the dip in tech. Geopolitical tensions in the Middle East and US-China trade friction remain persistent risks, yet they have not derailed the bullish momentum. Retailers are successfully leveraging AI to drive holiday sales, which are tracking toward record levels. Overall, the US economy is showing relative strength, supporting a stronger dollar and higher yields.",
   "regime": "risk-on",
   "assets": {
     "Nasdaq": {
       "bias": "bullish",
-      "why": "The index is leading the market rebound as investors buy the dip in AI-related stocks, showing resilience despite supply chain and export curb concerns."
+      "why": "The index is leading the market rebound as investors buy the dip in AI-related stocks, with a 2.6% gain reported on Friday."
     },
     "S&P 500": {
       "bias": "bullish",
-      "why": "The index is supported by strong retail data, resilient consumer spending, and a robust labor market."
+      "why": "The index is supported by resilient consumer spending, a robust labor market, and strong retail-exposed equity performance."
     },
     "Gold": {
-      "bias": "bullish",
-      "why": "Gold is performing strongly as a hedge against geopolitical risks, even in the face of a strengthening US dollar."
+      "bias": "neutral",
+      "why": "Gold was not covered in the provided notes."
     },
     "Oil": {
       "bias": "mixed",
-      "why": "Prices are supported by low inventories and Mideast supply risks, but face downward pressure from potential OPEC+ production increases."
+      "why": "Energy markets are reacting to conflicting signals from geopolitical tensions in the Middle East and broader economic growth expectations."
     }
   },
   "priced_in": [
+    "Resilient holiday sales despite inflationary headwinds",
     "High probability of a 25 basis point Fed rate hike",
-    "Resilient economy limiting aggressive rate cuts",
-    "Non-farm payrolls for November between 80,000 and 100,000",
-    "Potential OPEC+ output quota adjustments",
-    "Continued AI-driven growth despite supply chain headwinds"
+    "Non-farm payroll expectations of 80,000 to 100,000 jobs",
+    "Continued volatility as investors weigh AI growth against macro headwinds"
   ],
   "debates": [
-    "Whether labor market re-acceleration will force the Fed into a more hawkish stance than currently anticipated",
-    "The impact of US export controls on AI chips versus the long-term growth trajectory of AI spending"
+    "The sustainability of tech concentration risk versus the structural growth of AI",
+    "Whether labor market re-acceleration will force the Fed to maintain a 'higher for longer' stance"
   ],
   "watch_next": [
     "Non-farm payrolls report (December 1st)",
-    "Jensen Huang Congressional hearings (December 1st and 3rd)",
+    "Congressional hearings with Jensen Huang (December 1st and 3rd)",
     "Senate Banking Committee hearing (December 3rd)",
-    "OPEC+ meeting",
-    "Federal Reserve December meeting"
+    "Black Friday and Cyber Monday sales data"
   ],
-  "generated_at": "2026-11-28T10:46:43Z",
+  "generated_at": "2026-11-29T15:53:56Z",
   "based_on": [
-    "nBYglso_e4I",
-    "-Zb0K56sPeU"
+    "dZKohph6YYs",
+    "nBYglso_e4I"
   ],
   "model": "gemini-3.1-flash-lite"
 }
