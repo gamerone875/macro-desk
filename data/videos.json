@@ -1,5 +1,90 @@
 [
   {
+    "id": "AzFCC9fKZh8",
+    "title": "Nvidia's Huang to Face Congress This Week",
+    "channel": "Bloomberg Television",
+    "published": "2026-11-30T23:56:51Z",
+    "live": "none",
+    "minutes": 47.9,
+    "thumbnail": "https://i.ytimg.com/vi/AzFCC9fKZh8/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=AzFCC9fKZh8",
+    "notes": {
+      "headline": "Nvidia CEO Jensen Huang to Face Congressional Scrutiny Over China Chip Exports",
+      "summary": "Nvidia CEO Jensen Huang is set to testify before Congress regarding the discovery of advanced Blackwell chips in a Shanghai data center, raising significant national security concerns. This incident has intensified scrutiny over the effectiveness of US export controls and the broader geopolitical risks facing American companies in China. The situation creates uncertainty for the AI sector as lawmakers push for stricter oversight and potential new trade restrictions.",
+      "key_takeaways": [
+        "Nvidia Blackwell chips were discovered in a Shanghai data center linked to an alleged Chinese intelligence asset.",
+        "Jensen Huang faces upcoming congressional hearings to address export control compliance and chip diversion.",
+        "The US government has issued warnings to American firms regarding the deteriorating investment climate in China.",
+        "Nvidia is launching a 'fleet intelligence service' software to track the location of its chips.",
+        "Lawmakers are under pressure to tighten export enforcement and close gaps in current technology sanctions."
+      ],
+      "macro": [
+        "Geopolitics: US-China relations are deteriorating with a shift toward a more hawkish US policy stance.",
+        "Trade: Potential for increased US tariffs on Chinese goods and retaliatory Chinese export controls on rare earths.",
+        "National Security: Concerns regarding espionage and the diversion of advanced AI technology to China."
+      ],
+      "priced_in": [
+        "Market is anticipating volatility for Nvidia and the broader AI sector ahead of congressional hearings.",
+        "Investors are bracing for potential new export restrictions or tighter enforcement measures.",
+        "Increased geopolitical risk and potential disruption to global supply chains."
+      ],
+      "fundamentals": [
+        "Nvidia faces significant reputational and regulatory risks due to the chip diversion incident.",
+        "The AI sector faces potential headwinds if export controls are tightened or supply chains are restricted.",
+        "CoreWeave secured a $4.3 billion loan to purchase Nvidia chips for Meta's AI infrastructure.",
+        "Anthropic delayed the release of its next AI model to address security and safety concerns."
+      ],
+      "assets": [
+        {
+          "asset": "Nasdaq",
+          "bias": "bearish",
+          "view": "Tech stocks face uncertainty and potential downside from regulatory crackdowns and geopolitical tensions.",
+          "source": "Norah Mulinda, Maggie Eastland, and Jennifer Welch, Bloomberg"
+        },
+        {
+          "asset": "S&P 500",
+          "bias": "mixed",
+          "view": "The index is facing headwinds from geopolitical risks and a deteriorating business environment in China.",
+          "source": "Norah Mulinda, Bloomberg"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Rep. Glenn Ivey",
+          "role": "Democratic Congressman, Maryland",
+          "key_view": "Expressed concerns about Nvidia's export control compliance and questioned leadership accountability."
+        },
+        {
+          "name": "Eric Martin",
+          "role": "Reporter, Bloomberg News",
+          "key_view": "Highlighted the shift in US policy toward a more hawkish stance on China and rising geopolitical tension."
+        },
+        {
+          "name": "Jeanne Sheehan Zaino",
+          "role": "Democratic Strategist, Bloomberg Contributor",
+          "key_view": "The situation underscores the need for a thorough investigation into how chips reached China and the national security implications."
+        },
+        {
+          "name": "Patrick McHenry",
+          "role": "Former House Financial Services Committee Chair, Bloomberg Contributor",
+          "key_view": "The focus should be on proper congressional management and ensuring appropriate oversight of the investigation."
+        }
+      ],
+      "catalysts": [
+        "Congressional hearings with Jensen Huang (Dec 1-3)",
+        "Testimony from Nvidia's General Counsel (Wednesday)",
+        "Upcoming US jobs report on Friday",
+        "Future meetings between President Trump and President Xi"
+      ],
+      "sentiment": "risk-off",
+      "covered_minutes": 48,
+      "partial": false
+    },
+    "model": "gemini-3.1-flash-lite",
+    "manual": true,
+    "processed_at": "2026-12-01T07:05:09Z"
+  },
+  {
     "id": "TA7578x92MI",
     "title": "Stocks Get Tech Lift as AI Rally Picks Up Steam",
     "channel": "Bloomberg Television",
