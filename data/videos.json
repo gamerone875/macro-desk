@@ -1,5 +1,106 @@
 [
   {
+    "id": "TA7578x92MI",
+    "title": "Stocks Get Tech Lift as AI Rally Picks Up Steam",
+    "channel": "Bloomberg Television",
+    "published": "2026-11-30T23:06:06Z",
+    "live": "none",
+    "minutes": 48.9,
+    "thumbnail": "https://i.ytimg.com/vi/TA7578x92MI/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=TA7578x92MI",
+    "notes": {
+      "headline": "Tech stocks rally on AI momentum as investors await Nvidia congressional testimony",
+      "summary": "Major indices are rising as AI-driven optimism fuels tech stocks, despite ongoing concerns regarding inflation and geopolitical tensions. Market attention is focused on Nvidia's upcoming congressional testimony regarding export controls and the company's internal compliance overhaul. Meanwhile, resilient consumer demand and strong data center investment are supporting broader economic growth, even as logistics costs remain elevated.",
+      "key_takeaways": [
+        "Nvidia is overhauling compliance and board oversight ahead of CEO Jensen Huang's congressional testimony on export controls.",
+        "Summit Therapeutics shares surged 86% following positive results from a late-stage lung cancer drug trial.",
+        "Atmus Filtration raised its 2026 revenue guidance to 15% growth, citing strong data center demand.",
+        "Holiday shipping volumes are projected to rise 2% year-over-year, according to DHL Express US.",
+        "Anthropic has delayed its next AI model release by six weeks to prioritize safety protocols.",
+        "General Mills reported a 1% decline in comparable sales amid persistent inflationary pressures."
+      ],
+      "macro": [
+        "Geopolitical tensions regarding US-China technology export controls remain a primary market focus.",
+        "The US economy shows resilience with strong import/export volumes and persistent but manageable inflation.",
+        "Middle East conflicts are being monitored for potential impacts on global logistics and fuel costs."
+      ],
+      "priced_in": [
+        "Markets are pricing in continued volatility and potential regulatory headwinds for AI-focused companies.",
+        "Investors are balancing optimism for AI spending against caution regarding data center build-out costs."
+      ],
+      "fundamentals": [
+        "Data center demand is a key growth driver for industrial equipment and filtration sectors.",
+        "Logistics firms are managing record holiday volumes while navigating elevated fuel surcharges.",
+        "Corporate earnings remain mixed, with strong performance in tech and biotech offset by consumer staples headwinds."
+      ],
+      "assets": [
+        {
+          "asset": "Nasdaq 100",
+          "bias": "bullish",
+          "view": "The index is gathering momentum as part of a broader tech-led rally.",
+          "source": "Charlie Pellett, Bloomberg"
+        },
+        {
+          "asset": "S&P 500",
+          "bias": "bullish",
+          "view": "The index is trading higher, reflecting overall market optimism.",
+          "source": "Charlie Pellett, Bloomberg"
+        },
+        {
+          "asset": "Gold",
+          "bias": "bearish",
+          "view": "Spot gold is down approximately 0.6% to 0.7% in intraday trading.",
+          "source": "Charlie Pellett, Bloomberg"
+        },
+        {
+          "asset": "Oil",
+          "bias": "bearish",
+          "view": "WTI and Brent crude are trading lower amid broader market shifts.",
+          "source": "Charlie Pellett, Bloomberg"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Ed Ludlow",
+          "role": "Bloomberg Tech Host",
+          "key_view": "Nvidia is taking proactive steps to overhaul compliance and board oversight ahead of congressional scrutiny."
+        },
+        {
+          "name": "Ian King",
+          "role": "Bloomberg News US Semiconductor Reporter",
+          "key_view": "Congress is focused on whether Nvidia could have done more to prevent technology from reaching restricted Chinese entities."
+        },
+        {
+          "name": "Greg Hewitt",
+          "role": "CEO, DHL Express US",
+          "key_view": "Holiday shipping volumes are expected to rise 2% year-over-year, with businesses remaining optimistic despite higher fuel costs."
+        },
+        {
+          "name": "Steph Disher",
+          "role": "CEO, Atmus Filtration Technologies",
+          "key_view": "Atmus is seeing continued growth driven by data center demand and industrial filtration needs."
+        },
+        {
+          "name": "Matthew Griffin",
+          "role": "US Equities Reporter, Bloomberg News",
+          "key_view": "Tesla and SpaceX merger rumors are driving Tesla stock; Summit Therapeutics surged on positive drug trial data."
+        }
+      ],
+      "catalysts": [
+        "Nvidia CEO Jensen Huang's testimony before the Senate Banking Committee on Thursday",
+        "Upcoming Federal Reserve meeting",
+        "Friday jobs report",
+        "Ongoing congressional investigations into AI chip exports to China"
+      ],
+      "sentiment": "risk-on",
+      "covered_minutes": 49,
+      "partial": false
+    },
+    "model": "gemini-3.1-flash-lite",
+    "manual": true,
+    "processed_at": "2026-12-01T06:58:25Z"
+  },
+  {
     "id": "Vgn2HgHaxtY",
     "title": "Stocks Rally as Anthropic Rebounds & AI Optimism Returns",
     "channel": "Bloomberg Television",
