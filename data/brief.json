@@ -1,44 +1,44 @@
 {
-  "narrative": "The market is currently in a risk-on regime, driven by resilient consumer spending and a powerful rebound in AI-related equities. Despite concerns over labor market re-acceleration and potential Fed rate hikes, investors are actively buying the dip in tech. Geopolitical tensions in the Middle East and US-China trade friction remain persistent risks, yet they have not derailed the bullish momentum. Retailers are successfully leveraging AI to drive holiday sales, which are tracking toward record levels. Overall, the US economy is showing relative strength, supporting a stronger dollar and higher yields.",
+  "narrative": "Market sentiment is firmly risk-on, driven by robust consumer spending during the holiday weekend and a powerful rebound in AI-related equities. Record online sales and resilient employment data are fueling investor confidence, leading to a 'buy the dip' mentality and V-shaped recoveries. While AI infrastructure demand remains a primary catalyst for tech gains, concerns persist regarding regulatory scrutiny on chip exports to China and geopolitical tensions. Corporate insider buying has reached an 18-month high, signaling strong internal conviction in current valuations despite inflationary headwinds.",
   "regime": "risk-on",
   "assets": {
     "Nasdaq": {
       "bias": "bullish",
-      "why": "The index is leading the market rebound as investors buy the dip in AI-related stocks, with a 2.6% gain reported on Friday."
+      "why": "The index is being lifted by a strong rally in AI-related stocks and chipmakers, with a 2.6% gain reported on Friday."
     },
     "S&P 500": {
       "bias": "bullish",
-      "why": "The index is supported by resilient consumer spending, a robust labor market, and strong retail-exposed equity performance."
+      "why": "Resilient consumer spending and strong employment data support a positive outlook for retail-exposed equities, contributing to the index's best week since April 2025."
     },
     "Gold": {
       "bias": "neutral",
       "why": "Gold was not covered in the provided notes."
     },
     "Oil": {
-      "bias": "mixed",
-      "why": "Energy markets are reacting to conflicting signals from geopolitical tensions in the Middle East and broader economic growth expectations."
+      "bias": "neutral",
+      "why": "Afsaneh Beschloss notes that geopolitics and OPEC supply decisions are creating conflicting price pressures."
     }
   },
   "priced_in": [
-    "Resilient holiday sales despite inflationary headwinds",
-    "High probability of a 25 basis point Fed rate hike",
-    "Non-farm payroll expectations of 80,000 to 100,000 jobs",
-    "Continued volatility as investors weigh AI growth against macro headwinds"
+    "Buy the dip strategy with expectations for V-shaped recoveries",
+    "Strong holiday sales performance despite inflationary headwinds",
+    "Continued high demand for travel",
+    "Anticipation of regulatory tightening on AI chip exports"
   ],
   "debates": [
-    "The sustainability of tech concentration risk versus the structural growth of AI",
-    "Whether labor market re-acceleration will force the Fed to maintain a 'higher for longer' stance"
+    "Long-term value of AI infrastructure spending versus short-term hype",
+    "The 'valley of death' for traditional government oversight regarding Silicon Valley defense tech"
   ],
   "watch_next": [
-    "Non-farm payrolls report (December 1st)",
-    "Congressional hearings with Jensen Huang (December 1st and 3rd)",
-    "Senate Banking Committee hearing (December 3rd)",
-    "Black Friday and Cyber Monday sales data"
+    "Marvell, Okta, MongoDB, Credo, Salesforce, and Snowflake earnings",
+    "Nvidia CEO Jensen Huang Senate testimony",
+    "US jobs report and JOLTS data",
+    "Fed December 9th decision"
   ],
-  "generated_at": "2026-11-29T15:53:56Z",
+  "generated_at": "2026-12-01T06:55:28Z",
   "based_on": [
-    "dZKohph6YYs",
-    "nBYglso_e4I"
+    "Vgn2HgHaxtY",
+    "dZKohph6YYs"
   ],
   "model": "gemini-3.1-flash-lite"
 }

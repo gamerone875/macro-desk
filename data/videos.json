@@ -1,5 +1,110 @@
 [
   {
+    "id": "Vgn2HgHaxtY",
+    "title": "Stocks Rally as Anthropic Rebounds & AI Optimism Returns",
+    "channel": "Bloomberg Television",
+    "published": "2026-11-30T22:55:19Z",
+    "live": "none",
+    "minutes": 94.7,
+    "thumbnail": "https://i.ytimg.com/vi/Vgn2HgHaxtY/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=Vgn2HgHaxtY",
+    "notes": {
+      "headline": "Stocks rally on AI optimism and strong retail data as investors buy the dip",
+      "summary": "US equities rebounded as investors bought the dip in tech and AI-related stocks, with Anthropic leading gains. While markets remain in correction territory for November, resilience in consumer spending and corporate insider buying are supporting sentiment. Investors are now focused on upcoming earnings, the US jobs report, and Congressional testimony from Nvidia's CEO regarding China export controls.",
+      "key_takeaways": [
+        "Tech and AI-related stocks led the rally, with Anthropic shares rising 17%.",
+        "Shopify reported record $7.6 billion Black Friday sales, a 23% year-over-year increase.",
+        "Corporate insider buying reached an 18-month high, signaling confidence in valuations.",
+        "The US government warned firms of a deteriorating investment climate in China regarding intellectual property.",
+        "CoreWeave secured a $4.3 billion loan, highlighting the massive capital demand for AI infrastructure.",
+        "Small businesses remain resilient but face persistent headwinds from inflation and labor quality.",
+        "Fear of missing out (FOMO) continues to drive rapid V-shaped market recoveries."
+      ],
+      "macro": [
+        "US consumer confidence is at its highest level since early 2025.",
+        "Geopolitical tensions and potential US-China legal overlaps remain key risks.",
+        "Labor quality and inflation are the primary challenges for small businesses.",
+        "Congressional scrutiny on AI chip exports to China is intensifying."
+      ],
+      "priced_in": [
+        "Market participants are pricing in a 'buy the dip' strategy with expectations for V-shaped recoveries.",
+        "Investors are questioning the long-term value of AI infrastructure spending versus short-term hype.",
+        "Anticipation of potential regulatory tightening on AI chip exports."
+      ],
+      "fundamentals": [
+        "AI-referred traffic to Shopify merchants increased 5.7x year-over-year.",
+        "Arete downgraded Verizon and AT&T due to potential long-term competition from SpaceX.",
+        "Retail performance is mixed, with gains in Victoria's Secret but pressure on Lululemon and Nike.",
+        "Palo Alto Networks shares rose on strong cybersecurity demand."
+      ],
+      "assets": [
+        {
+          "asset": "Nasdaq 100",
+          "bias": "bullish",
+          "view": "The index is being lifted by a strong rally in AI-related stocks and chipmakers.",
+          "source": "anchors"
+        },
+        {
+          "asset": "S&P 500",
+          "bias": "bullish",
+          "view": "Stocks are showing resilience and building on the rebound from recent lows.",
+          "source": "Romaine Bostick, Bloomberg"
+        },
+        {
+          "asset": "Oil",
+          "bias": "neutral",
+          "view": "Geopolitics and OPEC supply decisions are creating conflicting price pressures.",
+          "source": "Afsaneh Beschloss, RockCreek"
+        },
+        {
+          "asset": "Other: Verizon",
+          "bias": "bearish",
+          "view": "Shares are under pressure following an Arete downgrade and competitive threats.",
+          "source": "anchors"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Afsaneh Beschloss",
+          "role": "Founder and CEO, RockCreek",
+          "key_view": "The AI trade has shifted from irrational exuberance to more rational, prudent momentum."
+        },
+        {
+          "name": "Steve Sosnick",
+          "role": "Chief Strategist, Interactive Brokers",
+          "key_view": "Market FOMO is currently overriding fundamental concerns, leading to rapid V-shaped recoveries."
+        },
+        {
+          "name": "Robert Schiffman",
+          "role": "Analyst, Bloomberg Intelligence",
+          "key_view": "AI-driven credit structures are becoming more sophisticated, allowing companies to lower their cost of capital."
+        },
+        {
+          "name": "Harley Finkelstein",
+          "role": "President, Shopify",
+          "key_view": "Black Friday sales hit a record $7.6 billion, with AI-referred traffic driving significant growth."
+        },
+        {
+          "name": "Kim Forrest",
+          "role": "Founder and CIO, Bokeh Capital Partners",
+          "key_view": "AI is a long-term winner, but there is caution regarding short-term hype and high infrastructure costs."
+        }
+      ],
+      "catalysts": [
+        "Marvell, Okta, MongoDB, Credo, Salesforce, and Snowflake earnings",
+        "Nvidia CEO Jensen Huang Senate testimony",
+        "US jobs report and JOLTS data",
+        "Fed December 9th decision"
+      ],
+      "sentiment": "risk-on",
+      "covered_minutes": 95,
+      "partial": false
+    },
+    "model": "gemini-3.1-flash-lite",
+    "manual": true,
+    "processed_at": "2026-12-01T06:55:25Z"
+  },
+  {
     "id": "dZKohph6YYs",
     "title": "Busiest Weekend For Holiday Shopping",
     "channel": "Bloomberg Television",
