@@ -1,5 +1,112 @@
 [
   {
+    "id": "N15RzzGSA0A",
+    "title": "Nvidia, Jensen Huang & Political Risks Threaten AI Rally",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-01T23:27:17Z",
+    "live": "none",
+    "minutes": 97.0,
+    "thumbnail": "https://i.ytimg.com/vi/N15RzzGSA0A/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=N15RzzGSA0A",
+    "notes": {
+      "headline": "Nvidia's Jensen Huang faces political scrutiny amid AI rally and US rate concerns",
+      "summary": "The market is experiencing a rally driven by AI infrastructure demand, though gains are tempered by rising Treasury yields and geopolitical risks. Nvidia CEO Jensen Huang is under Congressional scrutiny regarding chip export controls to China, though the company maintains compliance. Investors are balancing strong AI-related earnings and data center growth against macroeconomic headwinds and potential Federal Reserve rate hikes.",
+      "key_takeaways": [
+        "AI investment remains a primary market driver with data center construction spending exceeding $100 billion annually.",
+        "Nvidia CEO Jensen Huang testified that the company has not knowingly violated export controls regarding chip transfers to China.",
+        "Nvidia CFO Colette Kress maintains that demand exceeds supply and export restrictions will not materially alter growth forecasts.",
+        "The S&P 500 and Nasdaq are seeing a rebound, though some buying is attributed to short covering and mechanical flows.",
+        "The market is becoming more selective, focusing on companies that deploy AI efficiently and generate strong revenue.",
+        "AWS is diversifying its chip supply by developing internal hardware while maintaining its partnership with Nvidia."
+      ],
+      "macro": [
+        "US 10-year Treasury yield is back above 5%, reinforcing expectations for further Fed tightening.",
+        "Expectations are mounting that the Fed will hike rates at the next meeting.",
+        "Geopolitical tensions in the Middle East and tanker attacks are contributing to higher oil prices.",
+        "US data center construction spending is at record highs.",
+        "Financial conditions are tightening, which may impact future growth."
+      ],
+      "priced_in": [
+        "Market is pricing in a high probability of Fed rate hikes.",
+        "Uncertainty surrounding US-China trade relations and potential regulatory impacts on tech.",
+        "Oil market is pricing in supply risks due to geopolitical tensions.",
+        "Expectations of stable GDP growth in Q4."
+      ],
+      "fundamentals": [
+        "Nvidia continues to see strong demand for AI chips despite regulatory challenges.",
+        "GitLab shares surged 26% on strong results, while MongoDB and Credo Technology Group saw declines.",
+        "Okta and NetApp reported strong revenue and EPS results.",
+        "Marvell Technology reported results in line with estimates with a positive outlook.",
+        "Dental industry shows resilience through AI and cloud-based software adoption."
+      ],
+      "assets": [
+        {
+          "asset": "S&P 500",
+          "bias": "bullish",
+          "view": "The index is showing resilience with a third straight day of gains.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Rates",
+          "bias": "bearish",
+          "view": "Rising yields, with the 10-year above 5%, reflect ongoing macroeconomic concerns.",
+          "source": "Romaine Bostick, Bloomberg"
+        },
+        {
+          "asset": "Oil",
+          "bias": "bullish",
+          "view": "Geopolitical tensions and tanker attacks are pushing prices higher.",
+          "source": "Tim Stenovec, Bloomberg"
+        },
+        {
+          "asset": "Nasdaq",
+          "bias": "mixed",
+          "view": "Tech sentiment is influenced by regulatory scrutiny and mixed software earnings results.",
+          "source": "anchors"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Ross Gerber",
+          "role": "President and CEO, Gerber Kawasaki Wealth and Investment Management",
+          "key_view": "AI demand is well beyond supply, and current political scrutiny will not materially affect Nvidia."
+        },
+        {
+          "name": "Matt Garman",
+          "role": "CEO of AWS",
+          "key_view": "AWS is focused on delivering high-performance, cost-effective AI infrastructure to meet customer needs."
+        },
+        {
+          "name": "Greg Tuorto",
+          "role": "Small-cap Portfolio Manager, Goldman Sachs Asset Management",
+          "key_view": "Small-cap stocks offer broad growth opportunities beyond AI, particularly in healthcare and retail."
+        },
+        {
+          "name": "Richard Gelfond",
+          "role": "CEO, IMAX",
+          "key_view": "The movie business is seeing strong demand for premium, cinematic releases, with international markets driving growth."
+        },
+        {
+          "name": "Chris McGuire",
+          "role": "Senior Fellow for China & Emerging Technologies, Council on Foreign Relations",
+          "key_view": "Congressional focus should remain on the extent of export control violations and accountability."
+        }
+      ],
+      "catalysts": [
+        "Congressional hearings on Nvidia",
+        "US labor market report (Friday)",
+        "Fed meeting (next week)",
+        "Salesforce, Snowflake, and Five Below earnings"
+      ],
+      "sentiment": "mixed",
+      "covered_minutes": 97,
+      "partial": false
+    },
+    "model": "gemini-3.1-flash-lite",
+    "manual": true,
+    "processed_at": "2026-12-02T07:22:41Z"
+  },
+  {
     "id": "AzFCC9fKZh8",
     "title": "Nvidia's Huang to Face Congress This Week",
     "channel": "Bloomberg Television",
