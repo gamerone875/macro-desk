@@ -227,6 +227,58 @@
     "processed_at": "2026-12-04T06:55:39Z"
   },
   {
+    "id": "3kh8VYYVuxU",
+    "title": "Bitcoin Hits Two-Year Low on AI, Quantum Concerns",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-03T20:14:55Z",
+    "live": "none",
+    "minutes": 4.7,
+    "thumbnail": "https://i.ytimg.com/vi/3kh8VYYVuxU/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=3kh8VYYVuxU",
+    "notes": {
+      "headline": "Bitcoin hits two-year low amid concerns over AI and quantum computing threats",
+      "summary": "Bitcoin has dropped to a two-year low, with market participants expressing concerns that advancements in AI and quantum computing could potentially compromise the cryptographic foundations of cryptocurrencies. While there is no evidence of an immediate threat, the market is reacting to the possibility that these technologies could undermine the security of digital assets. This sell-off is occurring against a backdrop of broader market volatility and uncertainty.",
+      "key_takeaways": [
+        "Bitcoin has fallen to a two-year low, down nearly 60% from its October 2025 peak.",
+        "Concerns are growing that AI and quantum computing could threaten the cryptographic security underpinning Bitcoin and other cryptocurrencies.",
+        "Market participants are increasingly using terms like 'existential threat' to describe the potential impact of these technologies on the crypto market.",
+        "Despite the sell-off, long-term crypto investors remain optimistic, viewing the current decline as a potential opportunity.",
+        "The crypto market has historically proven resilient, having weathered numerous crises over the past decade."
+      ],
+      "macro": [
+        "US government warning over digital security has contributed to market anxiety."
+      ],
+      "priced_in": [
+        "The market is pricing in a potential threat to the underlying systems of cryptocurrencies, leading to a significant sell-off."
+      ],
+      "fundamentals": [
+        "Millions of Bitcoin tokens have been sitting dormant for more than seven years, according to research."
+      ],
+      "assets": [
+        {
+          "asset": "Other: Bitcoin",
+          "bias": "bearish",
+          "view": "Bitcoin is experiencing a significant sell-off, down 14% and hitting a two-year low due to fears surrounding AI and quantum threats.",
+          "source": "Vildana Hajric, Bloomberg News"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Vildana Hajric",
+          "role": "Cross-Asset Team Lead, Bloomberg News",
+          "key_view": "The crypto market is reacting to warnings about potential threats from AI and quantum computing, though these are currently theoretical concerns."
+        }
+      ],
+      "catalysts": [],
+      "sentiment": "risk-off",
+      "covered_minutes": 5,
+      "partial": false
+    },
+    "model": "gemini-3.1-flash-lite",
+    "manual": true,
+    "processed_at": "2026-12-04T06:57:15Z"
+  },
+  {
     "id": "N15RzzGSA0A",
     "title": "Nvidia, Jensen Huang & Political Risks Threaten AI Rally",
     "channel": "Bloomberg Television",
