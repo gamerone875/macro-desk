@@ -1,5 +1,133 @@
 [
   {
+    "id": "LV6Lmjv1HzI",
+    "title": "Nvidia’s Jensen Huang Faces Congress as Chip Stocks Rally",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-03T22:53:23Z",
+    "live": "none",
+    "minutes": 90.6,
+    "thumbnail": "https://i.ytimg.com/vi/LV6Lmjv1HzI/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=LV6Lmjv1HzI",
+    "notes": {
+      "headline": "Nvidia CEO Jensen Huang faces Congress on China chip diversion as rates pressure AI capex",
+      "summary": "Nvidia CEO Jensen Huang testified before Congress regarding the diversion and smuggling of AI chips into China, highlighting legislative focus on closing export control loopholes and remote compute access. Simultaneously, markets are contending with rising financing costs, with expectations of Fed rate hikes threatening to elevate the cost of capital for AI-related corporate debt and capex. While cybersecurity and AI-related stocks found support, broader equity markets traded mixed ahead of pivotal US jobs data and an upcoming Fed decision. Additionally, President Trump signed a bipartisan energy infrastructure bill aiming to accelerate permitting and lower power costs.",
+      "key_takeaways": [
+        "Nvidia CEO Jensen Huang acknowledged before Congress that some AI chips have been smuggled into China, intensifying bipartisan scrutiny on export controls.",
+        "Rising interest rates and higher cost of capital pose growing risks to AI infrastructure debt and corporate capex cycles.",
+        "Lawmakers and trade officials are tightening enforcement to prevent Chinese access to advanced compute via remote data centers and third-party countries.",
+        "Cybersecurity and select AI stocks rallied on data protection demand, while crypto experienced a sharp sell-off with Bitcoin down over 12%.",
+        "President Trump signed an energy infrastructure bill aimed at expediting permitting for pipelines and power grids to reduce energy costs.",
+        "Markets are maintaining a cautious stance ahead of the critical US payroll report and the upcoming Federal Reserve policy meeting."
+      ],
+      "macro": [
+        "Federal Reserve policy: Consensus expects at least a 25 bps rate hike at next week's meeting, with hawks pointing to persistent super-core inflation.",
+        "Labor market: US employment remains stable with low unemployment, reinforcing the Fed's higher-rate stance.",
+        "Geopolitics: US-China trade friction intensifies around high-end semiconductors and national security enforcement.",
+        "Fiscal policy: Bipartisan energy infrastructure legislation passed to accelerate domestic power and pipeline development."
+      ],
+      "priced_in": [
+        "At least a 25 basis point rate hike at next week's Fed meeting.",
+        "Potential for additional rate hikes extending across the current cycle, with bond markets pricing hikes out to 2027.",
+        "Heightened regulatory and export-control risk for the semiconductor supply chain.",
+        "Elevated volatility and potential refinancing stress in leveraged finance markets."
+      ],
+      "fundamentals": [
+        "Semiconductors: Companies face heightened regulatory compliance risks and export restrictions amid scrutiny of AI supply chains.",
+        "AI & Tech: Sustained AI infrastructure capex is challenged by escalating debt financing costs, though demand for cybersecurity and enterprise AI coding tools remains robust.",
+        "Energy: Streamlined permitting for pipelines and electric transmission is expected to boost infrastructure capacity.",
+        "Consumer: Danone is shifting its product mix toward protein and gut health to cater to the growing base of GLP-1 drug users."
+      ],
+      "assets": [
+        {
+          "asset": "Nasdaq",
+          "bias": "mixed",
+          "view": "Tech performance is divergent as cybersecurity and AI names gain while mega-cap tech faces valuation and regulatory scrutiny.",
+          "source": "anchors"
+        },
+        {
+          "asset": "S&P 500",
+          "bias": "neutral",
+          "view": "The index remained rangebound as market participants adopt a wait-and-see stance ahead of employment data and the Fed decision.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Rates",
+          "bias": "bearish",
+          "view": "Expectations of continued Fed rate hikes are driving yields higher and increasing the cost of capital.",
+          "source": "Winnie Cisar, CreditSights"
+        },
+        {
+          "asset": "Oil",
+          "bias": "bearish",
+          "view": "Brent crude is under downward pressure as new US energy infrastructure measures aim to increase supply and lower costs.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Other: Crypto",
+          "bias": "bearish",
+          "view": "Bitcoin plunged over 12%, dragging down the broader digital asset complex.",
+          "source": "anchors"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Jamieson Greer",
+          "role": "US Trade Representative",
+          "key_view": "The US is committed to enforcing export controls and utilizing trade agreements to ensure international cooperation."
+        },
+        {
+          "name": "Henrietta Levin",
+          "role": "Senior Fellow, CSIS",
+          "key_view": "Significant loopholes in export controls exist as China aggressively pursues high-end AI capabilities for technological independence."
+        },
+        {
+          "name": "Winnie Cisar",
+          "role": "Global Head of Strategy, CreditSights",
+          "key_view": "Rising borrowing costs and political scrutiny are sharply elevating the cost of capital for AI-related debt financing."
+        },
+        {
+          "name": "Cam Harvey",
+          "role": "Professor of Finance, Duke University",
+          "key_view": "The Fed risks a policy error by relying on lagged data to justify further rate hikes that could trigger a recession."
+        },
+        {
+          "name": "Liz Thomas",
+          "role": "Chief Market Strategist, SoFi",
+          "key_view": "Equity markets are undergoing a healthy rotation into defensives and industrials as investors scrutinize valuations."
+        },
+        {
+          "name": "John Belton",
+          "role": "Managing Director, Gabelli Funds",
+          "key_view": "The primary risk for Nvidia shareholders is the sustainability of the AI capex cycle alongside bipartisan political pressure."
+        },
+        {
+          "name": "Ian Lyngen",
+          "role": "Managing Director & Head of US Rates Strategy, BMO",
+          "key_view": "A resilient labor market allows the Fed to remain comfortable continuing rate hikes to combat persistent inflation."
+        },
+        {
+          "name": "Jarrod Agen",
+          "role": "Executive Director, White House National Energy Dominance Council",
+          "key_view": "The newly signed energy bill will fast-track approvals to lower domestic costs and expand energy independence."
+        }
+      ],
+      "catalysts": [
+        "US Jobs Report (Nonfarm Payrolls) tomorrow at 8:30 AM",
+        "University of Michigan Consumer Sentiment tomorrow",
+        "OECD Economic Outlook release tomorrow",
+        "FOMC Interest Rate Decision next week",
+        "US CPI Report next week",
+        "Upcoming meeting between President Trump and President Xi Jinping in roughly ten days"
+      ],
+      "sentiment": "mixed",
+      "covered_minutes": 91,
+      "partial": false
+    },
+    "model": "gemini-3.8-flash",
+    "manual": true,
+    "processed_at": "2026-12-04T06:50:57Z"
+  },
+  {
     "id": "N15RzzGSA0A",
     "title": "Nvidia, Jensen Huang & Political Risks Threaten AI Rally",
     "channel": "Bloomberg Television",
