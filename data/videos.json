@@ -128,6 +128,105 @@
     "processed_at": "2026-12-04T06:50:57Z"
   },
   {
+    "id": "VwPEX1eta9Q",
+    "title": "Sen. Warren Says Huang Lacks Credibility After Bruising Testimony",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-03T22:47:56Z",
+    "live": "none",
+    "minutes": 57.8,
+    "thumbnail": "https://i.ytimg.com/vi/VwPEX1eta9Q/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=VwPEX1eta9Q",
+    "notes": {
+      "headline": "Sen. Warren Questions Nvidia CEO Jensen Huang's Credibility Following Bruising Senate Testimony",
+      "summary": "Nvidia CEO Jensen Huang faced aggressive bipartisan questioning from the Senate Banking Committee regarding chip diversion to China and national security compliance. Senator Elizabeth Warren explicitly stated that Huang lacks credibility due to inconsistent testimony, leading to calls for potential subpoenas of Nvidia's board. This regulatory scrutiny creates significant uncertainty for Nvidia and the broader tech sector, which has been a primary driver of recent market performance. Investors are increasingly sensitive to these geopolitical and governance risks as the investigation into export control compliance intensifies.",
+      "key_takeaways": [
+        "Senator Elizabeth Warren declared that Jensen Huang lacks credibility, citing inconsistencies in his testimony regarding export controls.",
+        "The Senate Banking Committee is investigating whether Nvidia knowingly bypassed U.S. export restrictions on advanced chips to China.",
+        "Lawmakers are actively considering subpoenaing Nvidia's board of directors and Huang's personal devices.",
+        "Bipartisan frustration persists regarding Nvidia's internal controls, supply chain transparency, and governance oversight.",
+        "The hearing highlighted the intersection of AI technology, national security, and corporate accountability."
+      ],
+      "macro": [
+        "Escalating U.S.-China geopolitical tensions over advanced technology and semiconductor exports.",
+        "Increased congressional oversight regarding the national security implications of AI and quantum computing.",
+        "Concerns that AI advancements could potentially undermine existing cryptographic foundations."
+      ],
+      "priced_in": [
+        "Heightened market volatility for large-cap tech stocks due to regulatory and political scrutiny.",
+        "Increased sensitivity to news regarding U.S.-China trade relations and export compliance."
+      ],
+      "fundamentals": [
+        "Nvidia faces intense regulatory review of its supply chain and export compliance protocols.",
+        "Potential for increased operational costs and governance changes within the tech sector due to stricter oversight.",
+        "Bitcoin experienced significant selling pressure, dropping over 12% to a two-year low amid broader market jitters."
+      ],
+      "assets": [
+        {
+          "asset": "Nasdaq",
+          "bias": "bearish",
+          "view": "Regulatory scrutiny and potential investigations into Nvidia weigh on the tech-heavy index.",
+          "source": "anchors and Michael Shepard"
+        },
+        {
+          "asset": "Gold",
+          "bias": "bullish",
+          "view": "Gold surged 2.7% as investors sought safe-haven assets amid market uncertainty.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Oil",
+          "bias": "bearish",
+          "view": "WTI and Brent crude tumbled over 3% and 2.6% respectively on global economic uncertainty.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Other: Bitcoin",
+          "bias": "bearish",
+          "view": "Bitcoin fell over 12% to a two-year low amid market volatility.",
+          "source": "anchors"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Elizabeth Warren",
+          "role": "Democratic Senator from Massachusetts, Ranking Member of the Senate Banking Committee",
+          "key_view": "Jensen Huang lacks credibility and has provided inconsistent information regarding Nvidia's compliance with export controls."
+        },
+        {
+          "name": "Michael Shepard",
+          "role": "Senior Editor, Technology & Strategic Industries, Bloomberg News",
+          "key_view": "Bipartisan frustration with Huang's testimony is driving increased calls for subpoenas and deeper investigations."
+        },
+        {
+          "name": "Ian King",
+          "role": "Bloomberg News US Semiconductor Reporter",
+          "key_view": "Huang's testimony was marked by defensiveness, prompting lawmakers to seek more information from the board."
+        },
+        {
+          "name": "Ed Ludlow",
+          "role": "Bloomberg Tech Host",
+          "key_view": "Lawmakers remain unsatisfied with Huang's explanations regarding Nvidia's engagement with government agencies."
+        },
+        {
+          "name": "Vildana Hajric",
+          "role": "Bloomberg News Cross-Asset Team Lead",
+          "key_view": "Concerns about AI and quantum computing impacting crypto foundations are spooking investors."
+        }
+      ],
+      "catalysts": [
+        "Ongoing Senate Banking Committee investigation into Nvidia's export compliance.",
+        "Potential subpoena of Nvidia's board of directors.",
+        "Upcoming testimony from Commerce Secretary Howard Lutnick."
+      ],
+      "sentiment": "risk-off",
+      "covered_minutes": 58,
+      "partial": false
+    },
+    "model": "gemini-3.1-flash-lite",
+    "manual": true,
+    "processed_at": "2026-12-04T06:55:39Z"
+  },
+  {
     "id": "N15RzzGSA0A",
     "title": "Nvidia, Jensen Huang & Political Risks Threaten AI Rally",
     "channel": "Bloomberg Television",
