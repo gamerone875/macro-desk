@@ -1,47 +1,45 @@
 {
-  "narrative": "Markets are trading in a sharp risk-off posture triggered by an unexpected contraction in November non-farm payrolls of 6,000 alongside an acute sell-off in technology megacaps. Investor sentiment took a hit as Nvidia plunged around 8% following a delayed 10-Q filing, internal board probes, and intense congressional scrutiny over AI chip export diversions to China. Broader AI enthusiasm was further rattled by reports that OpenAI is pivoting staff priorities toward revenue generation ahead of a potential IPO. In the rates space, 10-year Treasury yields remained stubbornly above 5%, though traders began paring back hawkish Fed bets after the soft employment print. Consequently, safe-haven demand lifted gold, while crude oil and equities suffered broad declines on mounting economic growth concerns.",
+  "narrative": "US markets experienced a pronounced risk-off selloff triggered by an unexpected contraction in November non-farm payrolls, which fell by 6,000. Mega-cap tech and semiconductor equities led the downturn, with Nvidia tumbling roughly 8% amid delayed 10-Q filings, board inquiries, and intensifying congressional scrutiny over China chip export controls. Market sentiment was further dampened by OpenAI shifting its core focus toward revenue generation ahead of a potential IPO, alongside 10-year Treasury yields remaining elevated above 5%. In response, safe-haven demand drove a rally in gold as traders recalibrated hawkish Federal Reserve expectations. Crude oil declined sharply under the weight of mounting global growth concerns and US infrastructure legislation aimed at boosting domestic energy supply.",
   "regime": "risk-off",
   "assets": {
     "Nasdaq": {
       "bias": "bearish",
-      "why": "The index dropped over 2% due to heavy selling across semiconductors and AI megacaps, pressured by Nvidia's regulatory troubles and OpenAI's strategic shift, as reported by Charlie Pellett and anchors."
+      "why": "Charlie Pellett and Bloomberg anchors highlight sharp declines exceeding 2% as semiconductor shares sold off heavily following Nvidia's governance and export probe headwinds, alongside OpenAI's strategic shift toward revenue."
     },
     "S&P 500": {
       "bias": "bearish",
-      "why": "The benchmark fell 1.3% to 1.5% in a broad-based retreat sparked by the unexpected decline in payrolls and heavy drag from tech, according to Charlie Pellett and anchors."
+      "why": "Charlie Pellett reports the index dropped between 1.3% and 1.5% in a broad-based decline sparked by contractionary payroll data and AI megacap drag, even as Steven Rattner and Rebecca Patterson note rotation into defensive sectors."
     },
     "Gold": {
       "bias": "bullish",
-      "why": "Gold rallied between 1.4% and 2.7% on safe-haven inflows and reassessments that extreme fears over Fed hawkishness may be overdone, according to Tatiana Darie and anchors."
+      "why": "Tatiana Darie notes gold gained over 1.4% as extreme Fed hawkishness fears moderated, while anchors report safe-haven bids drove gains as high as 2.7% amid broader market turmoil."
     },
     "Oil": {
       "bias": "bearish",
-      "why": "WTI and Brent crude dropped 1.4% to over 3% amid global macroeconomic growth worries and new US energy infrastructure legislation aimed at expanding supply, according to Charlie Pellett and anchors."
+      "why": "Charlie Pellett and anchors report WTI and Brent crude slid between 1.4% and over 3% due to macro growth fears and downward pressure from US energy infrastructure permitting legislation."
     }
   },
   "priced_in": [
-    "Heightened regulatory and export-control compliance risks for semiconductor and AI hardware supply chains",
-    "Paring back of aggressive hawkish Fed bets following the negative November payrolls reading",
-    "At least a 25 basis point rate hike at the upcoming Fed meeting, previously priced alongside potential hikes out to 2027",
-    "Delays to the anticipated year-end market rally due to softening labor data and looming policy events"
+    "Pared-back hawkish Fed bets following the negative 6,000 non-farm payrolls print",
+    "Heightened regulatory, political, and export-control risks across the semiconductor supply chain to China",
+    "Elevated volatility and regulatory scrutiny for AI infrastructure and mega-cap tech valuations",
+    "Refinancing stress and rising debt-financing costs in leveraged finance due to high interest rates"
   ],
   "debates": [
-    "Guneet Dhingra of BNP Paribas argues the broader interest-rate trend remains intact without overreacting to a single payroll report, despite 10-year yields holding above 5%.",
-    "Tatiana Darie of Bloomberg News notes that extreme fears over Fed hawkishness may be overdone, contrasting with Winnie Cisar of CreditSights who highlighted that expectations of rate hikes continue to drive yields higher.",
-    "Long-term crypto holders view the sharp digital asset sell-off as an opportunity, while broader markets view AI and quantum developments as an existential cryptographic threat."
+    "Guneet Dhingra contends the broader interest-rate trend remains intact without overreacting to one soft jobs report, contrasting with previous consensus that braced for persistent Fed rate hikes.",
+    "Steven Rattner and Rebecca Patterson point to rotation into defensives amid severe wealth and market dispersion, while select earnings (Netskope, Ulta Beauty) showed idiosyncratic demand resilience.",
+    "Whether AI corporate capex cycles can endure high borrowing costs and debt scrutiny versus continuing robust demand for AI data protection and cybersecurity."
   ],
   "watch_next": [
-    "FOMC interest rate decision (Wednesday)",
+    "Federal Reserve interest rate decision (Wednesday)",
     "US CPI inflation data release (Thursday)",
     "US government funding deadline (Friday)",
-    "Revisions to November nonfarm payrolls data",
-    "University of Michigan Consumer Sentiment report",
-    "OECD Economic Outlook release",
-    "Upcoming meeting between President Trump and President Xi Jinping in roughly ten days",
-    "Ongoing Senate Banking Committee investigation, potential Nvidia board subpoenas, and testimony from Commerce Secretary Howard Lutnick"
+    "Commerce Secretary Howard Lutnick's upcoming testimony and potential Senate subpoenas regarding Nvidia",
+    "Meeting between President Trump and President Xi Jinping in roughly ten days"
   ],
-  "generated_at": "2026-12-05T09:41:12Z",
+  "generated_at": "2026-12-05T09:45:08Z",
   "based_on": [
+    "AIUgV1r6siI",
     "o5hUxg-SWwQ",
     "ntLl1_nFdbY",
     "3kh8VYYVuxU",

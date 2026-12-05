@@ -1,5 +1,92 @@
 [
   {
+    "id": "AIUgV1r6siI",
+    "title": "Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-05T00:09:33Z",
+    "live": "none",
+    "minutes": 56.6,
+    "thumbnail": "https://i.ytimg.com/vi/AIUgV1r6siI/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=AIUgV1r6siI",
+    "notes": {
+      "headline": "Rising wealth inequality and corporate governance risks challenge market stability",
+      "summary": "The discussion examines the widening wealth gap driven by stock market performance and the critical role of corporate governance in tech sector stability. Experts highlight that while corporate profits outpace wage growth, structural issues like key-person dependency in AI firms and housing affordability require policy and strategic attention. These factors collectively influence investor sentiment and the ongoing rotation into defensive assets.",
+      "key_takeaways": [
+        "Wealth inequality is accelerating as stock market gains disproportionately benefit the top tier of the population.",
+        "Corporate profits are growing at over 15% annually, significantly outpacing average wage growth.",
+        "Corporate governance and succession planning are vital for long-term stability in AI-driven tech companies.",
+        "The Denver housing market shows that increased supply can successfully lower rents, bucking national trends.",
+        "Taxing unrealized capital gains is proposed as a potential, albeit complex, tool to address wealth concentration."
+      ],
+      "macro": [
+        "High interest rates and financing costs continue to impact real estate development and affordability.",
+        "Geopolitical tensions regarding technology exports to China remain a significant risk for the tech sector.",
+        "The US economy is experiencing a rotation out of AI-focused stocks into defensive sectors."
+      ],
+      "priced_in": [
+        "Market participants are monitoring the impact of AI-related investigations on tech valuations.",
+        "Investors are rotating into defensive assets with strong balance sheets and free cash flow."
+      ],
+      "fundamentals": [
+        "Corporate profits are growing at 15%+ annually versus 4% income growth for the average American.",
+        "Nvidia's leadership and governance are under scrutiny following management changes and export investigations.",
+        "Denver's housing market is undergoing a supply-driven correction in rental prices."
+      ],
+      "assets": [
+        {
+          "asset": "S&P 500",
+          "bias": "mixed",
+          "view": "Stock market gains are driving wealth concentration, while investors rotate into defensive sectors due to market dispersion.",
+          "source": "Steven Rattner and Rebecca Patterson"
+        },
+        {
+          "asset": "Nasdaq",
+          "bias": "mixed",
+          "view": "Tech sector volatility is elevated due to corporate governance concerns and geopolitical risks.",
+          "source": "Sam Palmisano"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Steven Rattner",
+          "role": "Chairman and CEO, Willett Advisors",
+          "key_view": "Wealth inequality is a significant issue that needs to be addressed through tax policy to maintain economic and social stability."
+        },
+        {
+          "name": "Sam Palmisano",
+          "role": "Chairman, Center for Global Enterprise",
+          "key_view": "Corporate governance and succession planning are vital for the long-term success of tech companies."
+        },
+        {
+          "name": "Rebecca Patterson",
+          "role": "Former Chief Investment Strategist, Bridgewater Associates",
+          "key_view": "Investors are rotating into defensive assets as market volatility and dispersion increase."
+        },
+        {
+          "name": "Chow Kiat Lim",
+          "role": "CEO, GIC",
+          "key_view": "GIC focuses on long-term, bottom-up investment in high-quality assets and secular trends."
+        },
+        {
+          "name": "Joshua Crawley",
+          "role": "Interim CEO, Denver Housing Authority",
+          "key_view": "Public-private partnerships and tax credits are essential for addressing housing affordability."
+        }
+      ],
+      "catalysts": [
+        "Ongoing investigations into Nvidia's technology exports",
+        "Future housing market data releases for major US cities",
+        "Continued monitoring of AI sector developments and regulatory responses"
+      ],
+      "sentiment": "mixed",
+      "covered_minutes": 57,
+      "partial": false
+    },
+    "model": "gemini-3.1-flash-lite",
+    "manual": true,
+    "processed_at": "2026-12-05T09:44:34Z"
+  },
+  {
     "id": "o5hUxg-SWwQ",
     "title": "US Stocks Tumble as OpenAI Tells Staff to Target Revenue",
     "channel": "Bloomberg Television",
