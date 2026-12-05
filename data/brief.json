@@ -1,43 +1,48 @@
 {
-  "narrative": "Markets have shifted into a sharp risk-off stance triggered by tech-led equity weakness and sudden growth concerns following a 6,000 drop in November nonfarm payrolls. Nvidia slid roughly 8% amid delayed 10-Q filings, internal board inquiries, and bruising congressional scrutiny over export-control diversions to China, dragging down mega-cap sentiment. Meanwhile, 10-year Treasury yields held above 5%, keeping financing pressure on corporate capex ahead of an impending Federal Reserve rate decision. Geopolitical friction with China escalated further over semiconductor restrictions and alleged cyber intrusions. Consequently, safe-haven demand pushed gold sharply higher, while crude oil retreated on global economic uncertainty and domestic energy supply measures.",
+  "narrative": "Markets are trading in a sharp risk-off posture triggered by an unexpected contraction in November non-farm payrolls of 6,000 alongside an acute sell-off in technology megacaps. Investor sentiment took a hit as Nvidia plunged around 8% following a delayed 10-Q filing, internal board probes, and intense congressional scrutiny over AI chip export diversions to China. Broader AI enthusiasm was further rattled by reports that OpenAI is pivoting staff priorities toward revenue generation ahead of a potential IPO. In the rates space, 10-year Treasury yields remained stubbornly above 5%, though traders began paring back hawkish Fed bets after the soft employment print. Consequently, safe-haven demand lifted gold, while crude oil and equities suffered broad declines on mounting economic growth concerns.",
   "regime": "risk-off",
   "assets": {
     "Nasdaq": {
       "bias": "bearish",
-      "why": "Weighed down by steep drops in Nvidia and Oracle alongside mounting congressional scrutiny and regulatory risks surrounding AI chip supply chains, according to anchors and Michael Shepard."
+      "why": "The index dropped over 2% due to heavy selling across semiconductors and AI megacaps, pressured by Nvidia's regulatory troubles and OpenAI's strategic shift, as reported by Charlie Pellett and anchors."
     },
     "S&P 500": {
       "bias": "bearish",
-      "why": "Pressured by broad weakness across mega-cap tech and growth concerns ignited by contractionary payroll data, according to anchors."
+      "why": "The benchmark fell 1.3% to 1.5% in a broad-based retreat sparked by the unexpected decline in payrolls and heavy drag from tech, according to Charlie Pellett and anchors."
     },
     "Gold": {
       "bias": "bullish",
-      "why": "Surged 2.7% as market participants sought safe-haven protection amid market volatility and tech-driven risk-off sentiment, according to anchors."
+      "why": "Gold rallied between 1.4% and 2.7% on safe-haven inflows and reassessments that extreme fears over Fed hawkishness may be overdone, according to Tatiana Darie and anchors."
     },
     "Oil": {
       "bias": "bearish",
-      "why": "WTI and Brent tumbled over 3% and 2.6% respectively due to global economic uncertainty and new US energy infrastructure legislation aimed at expediting permitting to lower energy costs, according to anchors."
+      "why": "WTI and Brent crude dropped 1.4% to over 3% amid global macroeconomic growth worries and new US energy infrastructure legislation aimed at expanding supply, according to Charlie Pellett and anchors."
     }
   },
   "priced_in": [
-    "At least a 25 basis point rate hike at next week's Federal Reserve meeting, with rate hikes priced out to 2027",
-    "Heightened regulatory, political, and compliance risks across the AI semiconductor sector",
-    "Delay of the year-end rally amid cooling labor market data and tight monetary policy",
-    "Elevated volatility and refinancing stress for corporate AI infrastructure capex"
+    "Heightened regulatory and export-control compliance risks for semiconductor and AI hardware supply chains",
+    "Paring back of aggressive hawkish Fed bets following the negative November payrolls reading",
+    "At least a 25 basis point rate hike at the upcoming Fed meeting, previously priced alongside potential hikes out to 2027",
+    "Delays to the anticipated year-end market rally due to softening labor data and looming policy events"
   ],
   "debates": [
-    "Whether the interest-rate trend remains stable without overreacting to one soft payroll print (Guneet Dhingra, BNP Paribas) versus rising rates continuously escalating debt financing and capital costs (Winnie Cisar, CreditSights)",
-    "Whether the crypto crash represents an existential threat driven by quantum/AI cryptographic concerns or an attractive entry opportunity for long-term investors"
+    "Guneet Dhingra of BNP Paribas argues the broader interest-rate trend remains intact without overreacting to a single payroll report, despite 10-year yields holding above 5%.",
+    "Tatiana Darie of Bloomberg News notes that extreme fears over Fed hawkishness may be overdone, contrasting with Winnie Cisar of CreditSights who highlighted that expectations of rate hikes continue to drive yields higher.",
+    "Long-term crypto holders view the sharp digital asset sell-off as an opportunity, while broader markets view AI and quantum developments as an existential cryptographic threat."
   ],
   "watch_next": [
-    "Federal Reserve rate decision (Wednesday)",
-    "US CPI inflation report (Thursday)",
+    "FOMC interest rate decision (Wednesday)",
+    "US CPI inflation data release (Thursday)",
     "US government funding deadline (Friday)",
+    "Revisions to November nonfarm payrolls data",
+    "University of Michigan Consumer Sentiment report",
+    "OECD Economic Outlook release",
     "Upcoming meeting between President Trump and President Xi Jinping in roughly ten days",
-    "Testimony from Commerce Secretary Howard Lutnick and potential Senate subpoenas for Nvidia's board"
+    "Ongoing Senate Banking Committee investigation, potential Nvidia board subpoenas, and testimony from Commerce Secretary Howard Lutnick"
   ],
-  "generated_at": "2026-12-05T09:38:14Z",
+  "generated_at": "2026-12-05T09:41:12Z",
   "based_on": [
+    "o5hUxg-SWwQ",
     "ntLl1_nFdbY",
     "3kh8VYYVuxU",
     "VwPEX1eta9Q",
