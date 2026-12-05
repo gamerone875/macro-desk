@@ -1,5 +1,134 @@
 [
   {
+    "id": "ntLl1_nFdbY",
+    "title": "Nvidia Plunges as Weak Jobs Report Sparks Market Selloff",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-04T23:12:11Z",
+    "live": "none",
+    "minutes": 92.8,
+    "thumbnail": "https://i.ytimg.com/vi/ntLl1_nFdbY/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=ntLl1_nFdbY",
+    "notes": {
+      "headline": "Nvidia drops 8% and weak jobs report triggers tech-led broad market selloff",
+      "summary": "US equity markets sold off sharply following a weaker-than-expected November payrolls report that showed a loss of 6,000 jobs, raising concerns about cooling economic growth. Tech and AI shares led declines, pressured by an 8% drop in Nvidia amid a delayed 10-Q filing, board investigations into CEO Jensen Huang, and mounting export control scrutiny. Investors are navigating crosscurrents of elevated Treasury yields above 5%, US-China cybersecurity friction, and positioning ahead of the upcoming Federal Reserve rate decision and CPI data.",
+      "key_takeaways": [
+        "November nonfarm payrolls dropped by 6,000, raising sudden economic growth concerns.",
+        "Nvidia fell ~8% amid a delayed 10-Q filing, board probes into CEO Jensen Huang, and export compliance reviews.",
+        "Oracle dropped 9% on debt protection concerns, while Bitcoin slid below $50,000.",
+        "10-year Treasury yields remained elevated above 5% despite the soft labor print.",
+        "US export restrictions on AI chips to China and alleged Chinese cyber intrusions added to geopolitical headwinds.",
+        "Netkscope beat estimates and raised full-year guidance, noting strong corporate demand for AI security."
+      ],
+      "macro": [
+        "November nonfarm payrolls fell by 6,000, signaling labor market cooling.",
+        "10-year Treasury yields remained elevated above 5%, sustaining market pressure.",
+        "US-China tensions escalated over alleged Chinese hacking of US government agencies and tightened AI chip export restrictions.",
+        "Federal Reserve rate decision and US CPI data are imminent, with fiscal deficit concerns growing alongside slowing growth."
+      ],
+      "priced_in": [
+        "Markets are pricing in heightened regulatory risks and volatility for the AI sector.",
+        "Growing caution that the year-end rally may be delayed amid cooling labor data and upcoming Fed policy moves."
+      ],
+      "fundamentals": [
+        "Nvidia dropped 7.8% to 8% (and slipped further in after-hours) after delaying its 10-Q filing, facing internal board probes over conflicts of interest and export compliance re-evaluations for Taiwan shipments.",
+        "Oracle fell 9% due to debt protection and rising cybersecurity defense costs.",
+        "Netskope reported strong earnings, beat estimates, and raised guidance on rising zero-trust and AI security adoption.",
+        "Bloomingdale's and StockX reported positive consumer traction in categories like fragrance, fine jewelry, footwear, and apparel despite a value-conscious environment."
+      ],
+      "assets": [
+        {
+          "asset": "S&P 500",
+          "bias": "bearish",
+          "view": "Under pressure from significant weakness in tech and AI megacaps alongside softening labor data.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Nasdaq",
+          "bias": "bearish",
+          "view": "Underperforming sharply due to steep declines in Nvidia, Oracle, and AI regulatory scrutiny.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Rates",
+          "bias": "mixed",
+          "view": "10-year yields stayed above 5%, though the broader interest-rate trend remains intact without overreacting to one payroll report.",
+          "source": "Guneet Dhingra, BNP Paribas"
+        },
+        {
+          "asset": "Other: Bitcoin",
+          "bias": "bearish",
+          "view": "Fell below the $50,000 level amid widespread risk-off sentiment in AI and tech assets.",
+          "source": "anchors"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Nancy Tengler",
+          "role": "CEO & CIO, Laffer Tengler Investments",
+          "key_view": "Market volatility provides opportunities to accumulate high-quality growth names despite near-term jitters."
+        },
+        {
+          "name": "Guneet Dhingra",
+          "role": "Head of US Rates Strategy, BNP Paribas",
+          "key_view": "The underlying rate trend remains intact, and investors should not overreact to a single weak payroll print."
+        },
+        {
+          "name": "Sanjay Beri",
+          "role": "CEO, Netskope",
+          "key_view": "Enterprise rush to adopt AI is driving massive demand for zero-trust security and data governance."
+        },
+        {
+          "name": "Emily Kilcrease",
+          "role": "Senior Fellow and Director, Center for a New American Security",
+          "key_view": "China remains an advanced cyber actor, and lingering US-China geopolitical tensions will continue to weigh on tech."
+        },
+        {
+          "name": "Yiqin Shen",
+          "role": "Bloomberg News",
+          "key_view": "New 23-hour trading sessions for US equities could potentially amplify liquidity risks and market volatility."
+        },
+        {
+          "name": "Dana D'Auria",
+          "role": "CIO and EVP of Wealth Solutions, Envestnet",
+          "key_view": "AI-driven productivity enhancements are in an early stage, leaving markets in a wait-and-see phase regarding long-term payoff."
+        },
+        {
+          "name": "Willy Shih",
+          "role": "Professor of Management Practice, Harvard Business School",
+          "key_view": "Export restrictions only buy time as overseas buyers develop workarounds, which threatens long-term demand for US chipmakers like Nvidia."
+        },
+        {
+          "name": "Sandra Rivera",
+          "role": "Chair, Visora",
+          "key_view": "AI solution demand continues to climb despite near-term value-chain capacity bottlenecks."
+        },
+        {
+          "name": "Olivier Bron",
+          "role": "CEO, Bloomingdale's",
+          "key_view": "Holiday retail momentum is solid, spearheaded by strong consumer demand in fine jewelry and fragrance."
+        },
+        {
+          "name": "Greg Schwartz",
+          "role": "CEO & Co-Founder, StockX",
+          "key_view": "Apparel and footwear engagement is healthy, driven by interactive formats such as live shopping."
+        }
+      ],
+      "catalysts": [
+        "US CPI data release (Thursday)",
+        "Federal Reserve rate decision (Wednesday)",
+        "US government funding deadline (Friday)",
+        "Revisions to November payrolls data",
+        "Congressional scrutiny and reviews into AI chip exports"
+      ],
+      "sentiment": "risk-off",
+      "covered_minutes": 93,
+      "partial": false
+    },
+    "model": "gemini-3.8-flash",
+    "manual": true,
+    "processed_at": "2026-12-05T09:37:57Z"
+  },
+  {
     "id": "LV6Lmjv1HzI",
     "title": "Nvidia’s Jensen Huang Faces Congress as Chip Stocks Rally",
     "channel": "Bloomberg Television",
