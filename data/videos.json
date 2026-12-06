@@ -1,5 +1,96 @@
 [
   {
+    "id": "OzTtLkAU7xc",
+    "title": "What Huang Said Behind Closed Doors, Live at Reagan National Defense Forum",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-05T17:26:34Z",
+    "live": "none",
+    "minutes": 152.3,
+    "thumbnail": "https://i.ytimg.com/vi/OzTtLkAU7xc/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=OzTtLkAU7xc",
+    "notes": {
+      "headline": "Nvidia faces governance and regulatory scrutiny as geopolitical tensions weigh on markets",
+      "summary": "Nvidia is under intense scrutiny following CEO Jensen Huang's closed-door testimony, a delayed SEC filing citing material weaknesses in financial controls, and potential legal investigations. These corporate governance issues, combined with broader geopolitical risks in the Middle East and China, have introduced significant volatility for tech stocks. Meanwhile, the market is monitoring debates over a proposed $1.5 trillion defense budget and signs of consumer financial stress in the retail sector.",
+      "key_takeaways": [
+        "Nvidia delayed its quarterly SEC filing due to material weaknesses in financial reporting controls.",
+        "CEO Jensen Huang's closed-door testimony revealed potential conflicts of interest and a lack of knowledge regarding key corporate clients.",
+        "The Nvidia board is investigating legal and compliance issues, with analysts warning of a 'black cloud' over the stock.",
+        "The US is debating a $1.5 trillion defense budget amid rising geopolitical tensions in Iran, Ukraine, and China.",
+        "Consumer spending is showing strain, with increased reliance on 'buy now, pay later' services for essential goods."
+      ],
+      "macro": [
+        "Geopolitical risks involving Iran, Russia, and China are impacting defense policy and tech export controls.",
+        "Congress is scrutinizing corporate security and financial reporting practices.",
+        "The US is prioritizing the reshoring of chip manufacturing to reduce reliance on foreign supply chains.",
+        "Rising consumer debt and the growth of the 'buy now, pay later' sector signal potential economic headwinds."
+      ],
+      "priced_in": [
+        "Market uncertainty regarding Nvidia's regulatory compliance and future revenue guidance.",
+        "Skepticism regarding the feasibility of a $1.5 trillion defense budget in the current political climate.",
+        "Expectations for continued volatility in Nvidia's stock price."
+      ],
+      "fundamentals": [
+        "Nvidia maintains strong AI demand, but legal and governance risks threaten to overshadow growth.",
+        "eBay is leveraging AI to authenticate high-value items and drive growth in the second-hand market.",
+        "Defense contractors are seeing increased demand for high-end munitions.",
+        "TSMC is increasing its US investment commitment to $365 billion."
+      ],
+      "assets": [
+        {
+          "asset": "Nasdaq",
+          "bias": "mixed",
+          "view": "Nvidia's governance issues and export control risks create significant headwinds for the broader tech sector.",
+          "source": "Mandeep Singh, Bloomberg Intelligence"
+        },
+        {
+          "asset": "Rates",
+          "bias": "neutral",
+          "view": "The market is awaiting clarity on defense spending and its potential impact on the broader economy.",
+          "source": "Hans Nichols, Axios"
+        },
+        {
+          "asset": "Other: Second-hand retail",
+          "bias": "bullish",
+          "view": "AI integration and sustainability trends are driving growth in the circular economy.",
+          "source": "Jamie Iannone, eBay"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Mandeep Singh",
+          "role": "Global Head of Technology Research, Bloomberg Intelligence",
+          "key_view": "Nvidia's strong AI demand is currently overshadowed by significant legal and corporate governance risks."
+        },
+        {
+          "name": "Dan Ives",
+          "role": "Partner and Senior Managing Director at Yorkville Ives & Co.",
+          "key_view": "Views the current situation as a 'black cloud' over Nvidia's stock, expecting range-bound performance until more clarity emerges."
+        },
+        {
+          "name": "Jamie Iannone",
+          "role": "President and CEO, eBay",
+          "key_view": "AI is essential for maintaining trust and safety in the second-hand marketplace, which is a key driver of growth."
+        },
+        {
+          "name": "Hans Nichols",
+          "role": "Political Reporter, Axios",
+          "key_view": "The $1.5 trillion defense budget is a major ask with significant political hurdles."
+        }
+      ],
+      "catalysts": [
+        "December 10: Jensen Huang to testify in a classified hearing before the House Intelligence Committee.",
+        "December 17: Lutnick hearing and potential impact on Nvidia.",
+        "Ongoing board investigation into Nvidia's legal and compliance issues."
+      ],
+      "sentiment": "mixed",
+      "covered_minutes": 152,
+      "partial": false
+    },
+    "model": "gemini-3.1-flash-lite",
+    "manual": true,
+    "processed_at": "2026-12-06T11:51:07Z"
+  },
+  {
     "id": "AIUgV1r6siI",
     "title": "Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
     "channel": "Bloomberg Television",

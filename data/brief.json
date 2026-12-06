@@ -1,50 +1,47 @@
 {
-  "narrative": "US markets experienced a pronounced risk-off selloff triggered by an unexpected contraction in November non-farm payrolls, which fell by 6,000. Mega-cap tech and semiconductor equities led the downturn, with Nvidia tumbling roughly 8% amid delayed 10-Q filings, board inquiries, and intensifying congressional scrutiny over China chip export controls. Market sentiment was further dampened by OpenAI shifting its core focus toward revenue generation ahead of a potential IPO, alongside 10-year Treasury yields remaining elevated above 5%. In response, safe-haven demand drove a rally in gold as traders recalibrated hawkish Federal Reserve expectations. Crude oil declined sharply under the weight of mounting global growth concerns and US infrastructure legislation aimed at boosting domestic energy supply.",
+  "narrative": "US equity markets are experiencing a risk-off retreat after November nonfarm payrolls unexpectedly contracted by 6,000, reigniting economic growth concerns. Tech and artificial intelligence megacaps are leading the downturn, hit by steep declines in Nvidia over a delayed 10-Q filing, internal board investigations, and impending US chip export restrictions to China. Broader AI sentiment softened further as OpenAI shifted internal focus toward revenue generation ahead of a potential IPO, and Oracle dropped on debt protection concerns. Meanwhile, 10-year Treasury yields remain stubbornly elevated above 5%, keeping pressure on asset valuations even as traders scale back extreme Fed hawkishness. In response, cross-asset flows show a clear rotation into safe havens, driving gold higher while crude oil falls on demand fears.",
   "regime": "risk-off",
   "assets": {
     "Nasdaq": {
       "bias": "bearish",
-      "why": "Charlie Pellett and Bloomberg anchors highlight sharp declines exceeding 2% as semiconductor shares sold off heavily following Nvidia's governance and export probe headwinds, alongside OpenAI's strategic shift toward revenue."
+      "why": "Charlie Pellett notes the index fell over 2% led by a 4.9% drop in semiconductors, while Mandeep Singh warns that Nvidia's governance probes and China export restrictions present acute headwinds."
     },
     "S&P 500": {
       "bias": "bearish",
-      "why": "Charlie Pellett reports the index dropped between 1.3% and 1.5% in a broad-based decline sparked by contractionary payroll data and AI megacap drag, even as Steven Rattner and Rebecca Patterson note rotation into defensive sectors."
+      "why": "Charlie Pellett highlights a broad-based decline of 1.3% to 1.5% triggered by the negative payroll print, with Steven Rattner and Rebecca Patterson observing defensive rotations away from high-dispersion AI names."
     },
     "Gold": {
       "bias": "bullish",
-      "why": "Tatiana Darie notes gold gained over 1.4% as extreme Fed hawkishness fears moderated, while anchors report safe-haven bids drove gains as high as 2.7% amid broader market turmoil."
+      "why": "Tatiana Darie reports gold gained 1.42% on safe-haven demand, noting that extreme fears over Federal Reserve hawkishness appear overdone following the weak jobs data."
     },
     "Oil": {
       "bias": "bearish",
-      "why": "Charlie Pellett and anchors report WTI and Brent crude slid between 1.4% and over 3% due to macro growth fears and downward pressure from US energy infrastructure permitting legislation."
+      "why": "Charlie Pellett reports that WTI and Brent crude dropped between 1.4% and 1.5% amid broader macroeconomic growth and demand concerns."
     }
   },
   "priced_in": [
-    "Pared-back hawkish Fed bets following the negative 6,000 non-farm payrolls print",
-    "Heightened regulatory, political, and export-control risks across the semiconductor supply chain to China",
-    "Elevated volatility and regulatory scrutiny for AI infrastructure and mega-cap tech valuations",
-    "Refinancing stress and rising debt-financing costs in leveraged finance due to high interest rates"
+    "Heightened regulatory scrutiny, compliance risks, and export restriction impacts on the AI semiconductor sector.",
+    "A moderation of hawkish Federal Reserve expectations following the negative 6,000 nonfarm payrolls print.",
+    "Investor rotation out of AI megacaps and into defensive assets with strong balance sheets and free cash flow.",
+    "Skepticism over the political feasibility of a proposed $1.5 trillion US defense budget."
   ],
   "debates": [
-    "Guneet Dhingra contends the broader interest-rate trend remains intact without overreacting to one soft jobs report, contrasting with previous consensus that braced for persistent Fed rate hikes.",
-    "Steven Rattner and Rebecca Patterson point to rotation into defensives amid severe wealth and market dispersion, while select earnings (Netskope, Ulta Beauty) showed idiosyncratic demand resilience.",
-    "Whether AI corporate capex cycles can endure high borrowing costs and debt scrutiny versus continuing robust demand for AI data protection and cybersecurity."
+    "Guneet Dhingra of BNP Paribas argues 10-year yields holding above 5% indicate the broader rate trend remains intact despite the soft payroll print, whereas the wider market aggressively pared back hawkish Fed expectations.",
+    "Steven Rattner and Rebecca Patterson highlight the tension between corporate profits growing above 15% and average wages rising just 4%, raising debates on wealth inequality and taxing unrealized capital gains."
   ],
   "watch_next": [
-    "Federal Reserve interest rate decision (Wednesday)",
+    "Federal Reserve rate decision (Wednesday)",
     "US CPI inflation data release (Thursday)",
     "US government funding deadline (Friday)",
-    "Commerce Secretary Howard Lutnick's upcoming testimony and potential Senate subpoenas regarding Nvidia",
-    "Meeting between President Trump and President Xi Jinping in roughly ten days"
+    "December 10: Jensen Huang classified testimony before the House Intelligence Committee",
+    "December 17: Lutnick hearing and potential regulatory updates on Nvidia"
   ],
-  "generated_at": "2026-12-05T09:45:08Z",
+  "generated_at": "2026-12-06T11:53:20Z",
   "based_on": [
+    "OzTtLkAU7xc",
     "AIUgV1r6siI",
     "o5hUxg-SWwQ",
-    "ntLl1_nFdbY",
-    "3kh8VYYVuxU",
-    "VwPEX1eta9Q",
-    "LV6Lmjv1HzI"
+    "ntLl1_nFdbY"
   ],
   "model": "gemini-3.8-flash"
 }
