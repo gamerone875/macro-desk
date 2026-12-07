@@ -1,49 +1,50 @@
 {
-  "narrative": "US equity markets are experiencing elevated volatility and risk-off pressure driven by severe headwinds in megacap tech and conflicting macroeconomic crosscurrents. Nvidia is under intense pressure following delayed SEC filings, internal board investigations, and heightened bipartisan congressional and CIA scrutiny over chip exports to China. Macro sentiment is caught between a softening labor market—marked by a surprise 6,000 decline in non-farm payrolls—and persistent inflation risks, with MetLife forecasting a 25 bps Fed rate hike this week and yields on the 10-year Treasury holding above 5.15%. Strategists are urging rebalancing out of overweight equities into high-yielding fixed income as corporate profits outpace wage growth amid rising geopolitical tensions. Meanwhile, exchanges are preparing for 23/5 trading hours, amplifying concerns over liquidity and off-peak market volatility.",
+  "narrative": "The market is currently navigating a volatile risk-off environment driven by a combination of cooling US labor data and significant regulatory and governance headwinds for the AI sector. Nvidia's delayed 10-Q filing and ongoing criminal and congressional probes have triggered a sharp sell-off in tech, weighing heavily on the Nasdaq and S&P 500. Investors are simultaneously grappling with a hawkish Federal Reserve, which is expected to hike rates by 25bps, and elevated 10-year Treasury yields above 5%. Geopolitical tensions, particularly regarding US-China chip export restrictions and Middle East instability, continue to complicate the macro outlook. Consequently, capital is rotating out of high-growth tech into defensive assets and fixed income as market participants reassess the sustainability of the AI trade.",
   "regime": "risk-off",
   "assets": {
     "Nasdaq": {
       "bias": "bearish",
-      "view": "Pressured sharply lower by heavy selling in semiconductors and AI names, particularly Nvidia's regulatory and reporting troubles, Oracle's drop, and upcoming 23/5 trading liquidity concerns (Charlie Pellett, Mandeep Singh, Sam Palmisano)."
+      "why": "The index is under significant pressure from the sharp decline in Nvidia and broader semiconductor stocks due to regulatory probes and export control concerns."
     },
     "S&P 500": {
       "bias": "bearish",
-      "view": "Dragging down 1.3% to 1.5% due to broad tech weakness and cooling labor data, prompting calls from strategists like Barry Ritholtz and Drew Matus to trim overweight equity exposure in favor of fixed income."
+      "why": "Broad-based selling is occurring as investors rotate into defensive sectors and fixed income in response to cooling labor data and high interest rates."
     },
     "Gold": {
       "bias": "bullish",
-      "view": "Gained over 1.4% on safe-haven demand as Tatiana Darie notes extreme fears over Fed hawkishness may be overdone following weak payrolls."
+      "why": "Gold is attracting safe-haven demand as investors hedge against market volatility and reassess the Fed's hawkish policy path."
     },
     "Oil": {
       "bias": "bearish",
-      "view": "WTI and Brent crude dropped roughly 1.4% to 1.5% amid broader macroeconomic growth concerns triggered by softening economic data (Charlie Pellett)."
+      "why": "Prices are facing downward pressure due to broader macroeconomic growth concerns and potential for a 2027 supply surplus."
     }
   },
   "priced_in": [
-    "A 25 basis point rate hike from the Federal Reserve this week",
-    "Heightened regulatory, governance, and export-control risks surrounding Nvidia and AI semiconductors",
-    "Consensus overweight positioning in equities prompting rotations into fixed income",
-    "Skepticism regarding the feasibility of the proposed $1.5 trillion defense budget"
+    "25bps Fed rate hike for the current week",
+    "Heightened volatility and regulatory risk for the AI and semiconductor sectors",
+    "Continued US-China tech decoupling and export restrictions",
+    "10-year Treasury yields remaining above 5.15%"
   ],
   "debates": [
-    "Rate trajectory: MetLife expects a 25 bps hike this week plus at least one more in the new year due to inflation/wage risks, whereas softer NFP (-6,000) led other traders to pare back hawkish bets and expect relief",
-    "Equity exposure: Strategists advocate rotating out of equities into bonds yielding >5.15% vs. defensive sectors still benefiting from 15%+ corporate profit growth"
+    "Whether the current cooling in labor data warrants a pause in the Fed's tightening cycle or if inflation remains the primary priority",
+    "The feasibility of a $1.5 trillion defense budget in the current political climate",
+    "Whether the AI sector's long-term growth potential outweighs the immediate governance and regulatory 'black cloud' over Nvidia"
   ],
   "watch_next": [
-    "Federal Reserve interest rate decision and press conference (Wednesday)",
+    "Federal Reserve interest rate decision (Wednesday)",
+    "Jensen Huang's testimony before the House Intelligence Committee (December 10)",
     "US CPI data release (Thursday)",
     "US government funding deadline (Friday)",
-    "Jensen Huang classified testimony before House Intelligence Committee (December 10)",
-    "Lutnick hearing and potential Nvidia impact (December 17)",
-    "New York Fed economic data release next week"
+    "Lutnick hearing (December 17)"
   ],
-  "generated_at": "2026-12-07T06:43:02Z",
+  "generated_at": "2026-12-07T06:46:39Z",
   "based_on": [
+    "EjgaIZCdoT8",
     "khQMGNArGMs",
     "OzTtLkAU7xc",
     "AIUgV1r6siI",
     "o5hUxg-SWwQ",
     "ntLl1_nFdbY"
   ],
-  "model": "gemini-3.8-flash"
+  "model": "gemini-3.1-flash-lite"
 }

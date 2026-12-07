@@ -1,5 +1,116 @@
 [
   {
+    "id": "EjgaIZCdoT8",
+    "title": "Jensen Huang to Face More Questions as Nvidia Scandal Deepens",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-07T06:02:35Z",
+    "live": "none",
+    "minutes": 95.1,
+    "thumbnail": "https://i.ytimg.com/vi/EjgaIZCdoT8/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=EjgaIZCdoT8",
+    "notes": {
+      "headline": "Nvidia faces mounting regulatory scrutiny and criminal probe amid broader AI trade uncertainty",
+      "summary": "Nvidia is under pressure due to internal control weaknesses, delayed SEC filings, and a DOJ criminal probe into potential export control violations. Markets are simultaneously navigating central bank policy shifts from the Fed, RBA, and RBNZ, alongside geopolitical tensions in the Middle East. Investors are rotating into defensive positions as they assess the sustainability of AI-driven growth against tightening financial conditions and margin pressures.",
+      "key_takeaways": [
+        "Nvidia delayed its 10-Q filing citing material weaknesses in internal controls.",
+        "The DOJ is conducting a criminal probe into Nvidia and former executive Alice Huang regarding potential FARA violations.",
+        "CEO Jensen Huang faces scrutiny over testimony and potential US export control violations, though the DOJ has stated there is no current evidence of crimes.",
+        "Financial conditions have tightened significantly, potentially capping equity gains through 2027.",
+        "Geopolitical risks are driving capital outflows from Taiwan, impacting tech supply chain sentiment.",
+        "Central bank decisions from the Fed, RBA, and RBNZ are the primary focus for market direction."
+      ],
+      "macro": [
+        "Fed rate-tightening cycle is significantly tightening global financial conditions.",
+        "Geopolitical hostilities in the Middle East are disrupting supply chains and impacting inflation.",
+        "US labor market is cooling, providing a slight reprieve for the dollar and other currencies.",
+        "Japan's fiscal policy, including increased defense spending, supports domestic markets."
+      ],
+      "priced_in": [
+        "Market is pricing in a 25bps Fed rate hike for the current week.",
+        "Investors are pricing in continued volatility in the AI trade and tech sector.",
+        "Bond traders are weighing the risk of a flat or inverted US yield curve if the Fed over-tightens."
+      ],
+      "fundamentals": [
+        "Tech sector margins are under pressure due to rising supply-side costs.",
+        "AI-related demand remains robust, with NTT Data Group planning to double data center capacity.",
+        "Nvidia's supply chain remains under intense scrutiny due to heavy reliance on Taiwan.",
+        "Oil markets are seeing a rebound in exports with potential for a surplus in 2027."
+      ],
+      "assets": [
+        {
+          "asset": "Nasdaq | S&P 500",
+          "bias": "mixed",
+          "view": "Tighter financial conditions and regulatory probes create volatility, though AI demand provides support.",
+          "source": "Sean Darby, Mizuho Securities and anchors"
+        },
+        {
+          "asset": "Rates",
+          "bias": "bearish",
+          "view": "Higher US bond yields are tightening financial conditions and pressuring risk assets.",
+          "source": "Sean Darby, Mizuho Securities"
+        },
+        {
+          "asset": "Gold",
+          "bias": "bullish",
+          "view": "Gold is gaining ground due to the slide in US Treasury yields.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Oil",
+          "bias": "neutral",
+          "view": "Prices are fluctuating due to persistent Middle East hostilities and supply concerns.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Other: Yen",
+          "bias": "bearish",
+          "view": "The Yen remains under pressure if the Fed maintains a hawkish stance.",
+          "source": "anchors"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Sean Darby",
+          "role": "Managing Director at Mizuho Securities Asia",
+          "key_view": "Tighter financial conditions and margin pressure in tech are the primary risks for equity markets through 2027."
+        },
+        {
+          "name": "Kevin Whitelaw",
+          "role": "Bloomberg News",
+          "key_view": "Nvidia's regulatory and internal control issues are creating significant uncertainty and volatility."
+        },
+        {
+          "name": "Kazuhiko Nakayama",
+          "role": "CEO, NTT Data Group",
+          "key_view": "NTT Data Group plans to more than double its data center capacity to 3.3 gigawatts to meet AI demand."
+        },
+        {
+          "name": "Yuko Seimei",
+          "role": "CEO, Monex Group",
+          "key_view": "Monex Group is prioritizing cost optimization and long-term growth in digital assets."
+        },
+        {
+          "name": "Anthony Stephens",
+          "role": "Bloomberg Markets Reporter",
+          "key_view": "Geopolitical risks are driving both local and foreign investors to reduce exposure in Taiwan."
+        }
+      ],
+      "catalysts": [
+        "Fed, RBA, and RBNZ rate decisions",
+        "Nvidia's updated 10-Q filing",
+        "Jensen Huang's testimony before the Senate Committee on December 10",
+        "US jobs data",
+        "G20 Summit in Miami"
+      ],
+      "sentiment": "mixed",
+      "covered_minutes": 95,
+      "partial": false
+    },
+    "model": "gemini-3.1-flash-lite",
+    "manual": true,
+    "processed_at": "2026-12-07T06:46:27Z"
+  },
+  {
     "id": "khQMGNArGMs",
     "title": "Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal",
     "channel": "Bloomberg Television",
