@@ -1,5 +1,125 @@
 [
   {
+    "id": "khQMGNArGMs",
+    "title": "Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-06T16:46:07Z",
+    "live": "none",
+    "minutes": 145.3,
+    "thumbnail": "https://i.ytimg.com/vi/khQMGNArGMs/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=khQMGNArGMs",
+    "notes": {
+      "headline": "Exchanges plan 23/5 trading as Nvidia faces China probe and Fed weighs rate hikes",
+      "summary": "Major US stock exchanges, including Nasdaq and NYSE, are moving to introduce 23-hour, five-day trading starting in 2025, expanding access for global investors while stoking concerns about off-peak liquidity and volatility. At the same time, Nvidia and CEO Jensen Huang are facing intense scrutiny from intelligence agencies and lawmakers over national security risks and chip diversions to China. On the monetary policy front, strategists anticipate the Federal Reserve could deliver a 25 basis point interest rate hike this week to manage persistent wage and inflation pressures. Meanwhile, market strategists urge investors to trim overweighted equity positions and rebalance into bonds given attractive 10-year yields above 5%.",
+      "key_takeaways": [
+        "Nasdaq and NYSE are planning to launch 23/5 trading, beginning at 9:00 PM ET on Sundays.",
+        "Nvidia is under bipartisan congressional scrutiny and CIA review over chip smuggling and China ties.",
+        "MetLife expects the Fed to hike rates by 25 bps this week with at least one more hike in the new year.",
+        "Strategists recommend rebalancing overweight equity portfolios into bonds with 10-year yields above 5.15%.",
+        "Extended 23/5 trading hours raise market concerns over liquidity and heightened off-peak volatility.",
+        "Defense spending debates center on a potential $1.5 trillion budget for munitions replenishment and naval readiness."
+      ],
+      "macro": [
+        "Fed: MetLife expects a 25 bps rate hike this week and potential future hikes as inflation remains the priority.",
+        "Labor: Cooling employment data contrasts with wage growth risks that could feed a wage-price spiral.",
+        "Geopolitics: Rising US-China tensions regarding tech decoupling, chip diversion, space weapons, and Middle East deployments.",
+        "Fiscal: Debate over a $1.5 trillion defense budget request to replenish depleted munitions stockpiles."
+      ],
+      "priced_in": [
+        "Market expectations of a 25 basis point rate hike from the Fed this week.",
+        "Consensus overweight positioning in equities prompting recommendations to rotate into fixed income.",
+        "Continued US-China export restrictions and trade frictions in critical technology sectors."
+      ],
+      "fundamentals": [
+        "Nvidia: Under regulatory and legislative scrutiny regarding export control compliance and chip sales to China.",
+        "Bonds: 10-year yields above 5.15% are viewed as providing strong competitive returns relative to equities.",
+        "Defense Sector: Robust sustained demand for munitions stockpiles and fleet maintenance across multiple theaters.",
+        "Consumer: Consumer spending is holding up, but declining real income presents an ongoing headwind."
+      ],
+      "assets": [
+        {
+          "asset": "Rates",
+          "bias": "bullish",
+          "view": "Yields above 5.15% provide an attractive entry point amid expectations of further Fed policy tightening.",
+          "source": "Barry Ritholtz, Ritholtz Wealth Management / Drew Matus, MetLife Investment Management"
+        },
+        {
+          "asset": "Nasdaq",
+          "bias": "mixed",
+          "view": "The index faces volatility from round-the-clock trading shifts alongside regulatory headwinds for major semiconductor holdings.",
+          "source": "Anchors / Barry Ritholtz, Ritholtz Wealth Management"
+        },
+        {
+          "asset": "S&P 500",
+          "bias": "mixed",
+          "view": "Investors are encouraged to trim overweight equity exposure to rebalance into fixed income amid wage and inflation risks.",
+          "source": "Barry Ritholtz, Ritholtz Wealth Management / Drew Matus, MetLife Investment Management"
+        },
+        {
+          "asset": "Other: Defense Sector",
+          "bias": "bullish",
+          "view": "Elevated requirements for munitions replenishment and naval hardware support sector demand.",
+          "source": "Pete Hegseth and Becca Wasser"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Drew Matus",
+          "role": "Chief Market Strategist, MetLife Investment Management",
+          "key_view": "The Fed will likely hike rates by 25 basis points this week to keep cooling inflation despite labor softening."
+        },
+        {
+          "name": "Barry Ritholtz",
+          "role": "Co-Founder & CIO, Ritholtz Wealth Management",
+          "key_view": "Portfolios should be rebalanced by taking profits from equities and allocating into bonds with 10-year yields above 5.15%."
+        },
+        {
+          "name": "Kevin Cramer",
+          "role": "US Senator (R-ND)",
+          "key_view": "Nvidia's China exposure presents critical national security concerns that necessitate technological decoupling."
+        },
+        {
+          "name": "Becca Wasser",
+          "role": "Defense Lead, Bloomberg Economics",
+          "key_view": "Advanced microchips are fundamental to military capability, making stringent export controls vital."
+        },
+        {
+          "name": "Kathy Warden",
+          "role": "Chair, CEO & President, Northrop Grumman",
+          "key_view": "The defense industrial base must satisfy competing operational demands across multiple global theaters."
+        },
+        {
+          "name": "Hung Cao",
+          "role": "Acting Navy Secretary",
+          "key_view": "Rebuilding naval fleet capacity is essential to counter integrated Chinese air, sea, and cyber threats."
+        },
+        {
+          "name": "Yiqin Shen",
+          "role": "Equities Reporter, Bloomberg News",
+          "key_view": "Moving to 23/5 trading expands overseas accessibility but creates uncertainties regarding off-hours liquidity."
+        },
+        {
+          "name": "Chris Wallace",
+          "role": "Journalist and Author",
+          "key_view": "Lawmakers across both parties view Nvidia's chip transactions in China as a significant national security threat."
+        }
+      ],
+      "catalysts": [
+        "Federal Reserve interest rate decision and press conference this Wednesday",
+        "Testimony by Nvidia CEO Jensen Huang before the House Intelligence Committee",
+        "Implementation of 23/5 round-the-clock trading on US exchanges in 2025",
+        "Upcoming congressional negotiations on the defense budget",
+        "New York Fed economic data release next week"
+      ],
+      "sentiment": "mixed",
+      "covered_minutes": 145,
+      "partial": false
+    },
+    "model": "gemini-3.8-flash",
+    "manual": true,
+    "processed_at": "2026-12-07T06:34:52Z"
+  },
+  {
     "id": "OzTtLkAU7xc",
     "title": "What Huang Said Behind Closed Doors, Live at Reagan National Defense Forum",
     "channel": "Bloomberg Television",

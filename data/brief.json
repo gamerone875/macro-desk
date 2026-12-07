@@ -1,43 +1,45 @@
 {
-  "narrative": "US equity markets are experiencing a risk-off retreat after November nonfarm payrolls unexpectedly contracted by 6,000, reigniting economic growth concerns. Tech and artificial intelligence megacaps are leading the downturn, hit by steep declines in Nvidia over a delayed 10-Q filing, internal board investigations, and impending US chip export restrictions to China. Broader AI sentiment softened further as OpenAI shifted internal focus toward revenue generation ahead of a potential IPO, and Oracle dropped on debt protection concerns. Meanwhile, 10-year Treasury yields remain stubbornly elevated above 5%, keeping pressure on asset valuations even as traders scale back extreme Fed hawkishness. In response, cross-asset flows show a clear rotation into safe havens, driving gold higher while crude oil falls on demand fears.",
+  "narrative": "US equity markets are experiencing elevated volatility and risk-off pressure driven by severe headwinds in megacap tech and conflicting macroeconomic crosscurrents. Nvidia is under intense pressure following delayed SEC filings, internal board investigations, and heightened bipartisan congressional and CIA scrutiny over chip exports to China. Macro sentiment is caught between a softening labor market—marked by a surprise 6,000 decline in non-farm payrolls—and persistent inflation risks, with MetLife forecasting a 25 bps Fed rate hike this week and yields on the 10-year Treasury holding above 5.15%. Strategists are urging rebalancing out of overweight equities into high-yielding fixed income as corporate profits outpace wage growth amid rising geopolitical tensions. Meanwhile, exchanges are preparing for 23/5 trading hours, amplifying concerns over liquidity and off-peak market volatility.",
   "regime": "risk-off",
   "assets": {
     "Nasdaq": {
       "bias": "bearish",
-      "why": "Charlie Pellett notes the index fell over 2% led by a 4.9% drop in semiconductors, while Mandeep Singh warns that Nvidia's governance probes and China export restrictions present acute headwinds."
+      "view": "Pressured sharply lower by heavy selling in semiconductors and AI names, particularly Nvidia's regulatory and reporting troubles, Oracle's drop, and upcoming 23/5 trading liquidity concerns (Charlie Pellett, Mandeep Singh, Sam Palmisano)."
     },
     "S&P 500": {
       "bias": "bearish",
-      "why": "Charlie Pellett highlights a broad-based decline of 1.3% to 1.5% triggered by the negative payroll print, with Steven Rattner and Rebecca Patterson observing defensive rotations away from high-dispersion AI names."
+      "view": "Dragging down 1.3% to 1.5% due to broad tech weakness and cooling labor data, prompting calls from strategists like Barry Ritholtz and Drew Matus to trim overweight equity exposure in favor of fixed income."
     },
     "Gold": {
       "bias": "bullish",
-      "why": "Tatiana Darie reports gold gained 1.42% on safe-haven demand, noting that extreme fears over Federal Reserve hawkishness appear overdone following the weak jobs data."
+      "view": "Gained over 1.4% on safe-haven demand as Tatiana Darie notes extreme fears over Fed hawkishness may be overdone following weak payrolls."
     },
     "Oil": {
       "bias": "bearish",
-      "why": "Charlie Pellett reports that WTI and Brent crude dropped between 1.4% and 1.5% amid broader macroeconomic growth and demand concerns."
+      "view": "WTI and Brent crude dropped roughly 1.4% to 1.5% amid broader macroeconomic growth concerns triggered by softening economic data (Charlie Pellett)."
     }
   },
   "priced_in": [
-    "Heightened regulatory scrutiny, compliance risks, and export restriction impacts on the AI semiconductor sector.",
-    "A moderation of hawkish Federal Reserve expectations following the negative 6,000 nonfarm payrolls print.",
-    "Investor rotation out of AI megacaps and into defensive assets with strong balance sheets and free cash flow.",
-    "Skepticism over the political feasibility of a proposed $1.5 trillion US defense budget."
+    "A 25 basis point rate hike from the Federal Reserve this week",
+    "Heightened regulatory, governance, and export-control risks surrounding Nvidia and AI semiconductors",
+    "Consensus overweight positioning in equities prompting rotations into fixed income",
+    "Skepticism regarding the feasibility of the proposed $1.5 trillion defense budget"
   ],
   "debates": [
-    "Guneet Dhingra of BNP Paribas argues 10-year yields holding above 5% indicate the broader rate trend remains intact despite the soft payroll print, whereas the wider market aggressively pared back hawkish Fed expectations.",
-    "Steven Rattner and Rebecca Patterson highlight the tension between corporate profits growing above 15% and average wages rising just 4%, raising debates on wealth inequality and taxing unrealized capital gains."
+    "Rate trajectory: MetLife expects a 25 bps hike this week plus at least one more in the new year due to inflation/wage risks, whereas softer NFP (-6,000) led other traders to pare back hawkish bets and expect relief",
+    "Equity exposure: Strategists advocate rotating out of equities into bonds yielding >5.15% vs. defensive sectors still benefiting from 15%+ corporate profit growth"
   ],
   "watch_next": [
-    "Federal Reserve rate decision (Wednesday)",
-    "US CPI inflation data release (Thursday)",
+    "Federal Reserve interest rate decision and press conference (Wednesday)",
+    "US CPI data release (Thursday)",
     "US government funding deadline (Friday)",
-    "December 10: Jensen Huang classified testimony before the House Intelligence Committee",
-    "December 17: Lutnick hearing and potential regulatory updates on Nvidia"
+    "Jensen Huang classified testimony before House Intelligence Committee (December 10)",
+    "Lutnick hearing and potential Nvidia impact (December 17)",
+    "New York Fed economic data release next week"
   ],
-  "generated_at": "2026-12-06T11:53:20Z",
+  "generated_at": "2026-12-07T06:43:02Z",
   "based_on": [
+    "khQMGNArGMs",
     "OzTtLkAU7xc",
     "AIUgV1r6siI",
     "o5hUxg-SWwQ",
