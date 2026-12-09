@@ -1,5 +1,137 @@
 [
   {
+    "id": "9X_i_9cXaaE",
+    "title": "Stocks Rebound Ahead of Fed Decision as AI Concerns Persist",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-08T22:54:24Z",
+    "live": "none",
+    "minutes": 89.5,
+    "thumbnail": "https://i.ytimg.com/vi/9X_i_9cXaaE/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=9X_i_9cXaaE",
+    "notes": {
+      "headline": "Stocks rebound ahead of Fed decision as AI concerns and retail challenges persist",
+      "summary": "US equities attempted to rebound from a two-day slide as investors awaited the Federal Reserve's policy decision while parsing labor productivity and corporate earnings. Labor productivity surged at its fastest pace in six years, even as core PCE inflation remains sticky above target. Investors are seeking diversification beyond mega-cap tech into fixed income and equal-weight equities. Meanwhile, retail earnings delivered mixed signals, highlighted by Lululemon's lowered guidance alongside investments in experiential brick-and-mortar retail.",
+      "key_takeaways": [
+        "Equities attempted a cautious rebound led by the Nasdaq and equal-weight S&P 500 as market participation broadened.",
+        "US labor productivity increased at its fastest annual clip in six years, while unit labor costs dropped and worker share of output touched historical lows.",
+        "Core PCE inflation remains sticky above the Fed's 2% target, keeping monetary policy at the center of investor focus.",
+        "Fixed income is gaining favor as higher yields restore its role as portfolio ballast and income generator against equity volatility.",
+        "Lululemon shares slid after same-store sales dropped 14%, driving a cut to full-year earnings guidance.",
+        "US holiday spending is projected to expand 4.05% year-over-year, with retailers leaning into experiential store upgrades and AI tools to drive foot traffic."
+      ],
+      "macro": [
+        "US labor productivity surged at the fastest annual pace in six years while unit labor costs fell.",
+        "Core PCE inflation accelerated over the trailing three months and remains above the Fed's 2% target.",
+        "Crude oil and gasoline prices have dropped roughly 20% since the prior FOMC meeting.",
+        "US economic activity remains supported by steady consumer spending and low unemployment, though inflation pressures household budgets."
+      ],
+      "priced_in": [
+        "Market expectations are heavily centered on the upcoming Fed rate decision, with debate over higher-for-longer policy rates.",
+        "Investors have priced in a higher cost of capital across corporate credit and tech valuations."
+      ],
+      "fundamentals": [
+        "Lululemon lowered full-year EPS guidance to $9.34-$9.59 after North American same-store sales dropped 19%.",
+        "Petco shares dropped 20% following a cut to its forward guidance.",
+        "Broadcom and Adobe are approaching earnings with investor focus on AI infrastructure demand versus software monetization.",
+        "AI-related corporate debt financing is expected to accelerate across investment-grade, high-yield, and leveraged loan markets.",
+        "Super Micro Computer issued a statement distancing itself from MegaSpeed, stating it was never a customer or end-user.",
+        "Broadridge Financial Solutions raised long-term financial targets citing robust shareholder participation."
+      ],
+      "assets": [
+        {
+          "asset": "Nasdaq",
+          "bias": "bullish",
+          "view": "The index posted gains of about 1% as it attempted to rebound from recent tech-driven declines.",
+          "source": "anchors"
+        },
+        {
+          "asset": "S&P 500",
+          "bias": "mixed",
+          "view": "The index traded fractionally higher to recover from two days of losses, with equal-weight outperforming cap-weighted tech.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Rates",
+          "bias": "bullish",
+          "view": "Fixed income provides attractive yield and essential ballast against equity market volatility.",
+          "source": "Kelley Gerrity, Morgan Stanley"
+        },
+        {
+          "asset": "Oil",
+          "bias": "bearish",
+          "view": "Prices have dropped roughly 20% since the previous FOMC meeting.",
+          "source": "anchors"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Kelley Gerrity",
+          "role": "Fixed Income Investment Strategist at Morgan Stanley",
+          "key_view": "Fixed income offers vital diversification and income, while 2027 could mark a structural inflection point for AI's broader impact on inflation, growth, and employment."
+        },
+        {
+          "name": "Ann Miletti",
+          "role": "Head of Equity Investments at Allspring Global Investments",
+          "key_view": "Investors are actively diversifying outside mega-cap tech into companies capable of turning AI into tangible productivity and bottom-line gains."
+        },
+        {
+          "name": "Aron Levine",
+          "role": "President at BMO US",
+          "key_view": "BMO delivered solid results across US and Canadian banking divisions with 7% revenue growth and healthy commercial loan demand."
+        },
+        {
+          "name": "Tim Gokey",
+          "role": "CEO at Broadridge Financial Solutions",
+          "key_view": "Broadridge raised long-term financial targets amid sustained momentum in investor and shareholder engagement."
+        },
+        {
+          "name": "Poonam Goyal",
+          "role": "Senior Analyst for US Retailing at Bloomberg Intelligence",
+          "key_view": "Lululemon requires a product-led turnaround that will take time as it resolves product fit, innovation, and brand positioning challenges."
+        },
+        {
+          "name": "Janine Stichter",
+          "role": "Managing Director, Consumer Equity Research at BTIG",
+          "key_view": "Lululemon is experiencing a pronounced growth deceleration caused by assortment missteps and an over-reliance on promotional activity."
+        },
+        {
+          "name": "Anjee Solanki",
+          "role": "National Director of Retail Services & Practice Groups at Colliers US",
+          "key_view": "Retailers are capturing resilient in-store spending by transforming physical locations into experiential destinations supported by AI tools."
+        },
+        {
+          "name": "Heather Boushey",
+          "role": "Professor of Practice at University of Pennsylvania, Kleinman Center",
+          "key_view": "Inflation continues to strain household budgets, reinforcing the need for Federal Reserve vigilance on price stability."
+        },
+        {
+          "name": "Deb Boyden",
+          "role": "Head of US Defined Contribution at Schroders",
+          "key_view": "Updated DOL guidance permits 401(k) retirement plans to incorporate private market investments for enhanced portfolio diversification."
+        },
+        {
+          "name": "Rebecca Wettemann",
+          "role": "CEO & Principal at Valoir",
+          "key_view": "Broadcom remains in a strong competitive position in AI hardware infrastructure, whereas enterprise software vendors face growing scrutiny regarding AI profitability."
+        }
+      ],
+      "catalysts": [
+        "Fed interest rate decision tomorrow at 2:00 PM ET",
+        "Fed Chair press conference tomorrow at 3:30 PM ET",
+        "Adobe earnings report tomorrow",
+        "Broadcom earnings report tomorrow",
+        "US existing home sales data tomorrow",
+        "US wholesale inventories data tomorrow"
+      ],
+      "sentiment": "mixed",
+      "covered_minutes": 90,
+      "partial": false
+    },
+    "model": "gemini-3.8-flash",
+    "manual": true,
+    "processed_at": "2026-12-09T07:40:58Z"
+  },
+  {
     "id": "EjgaIZCdoT8",
     "title": "Jensen Huang to Face More Questions as Nvidia Scandal Deepens",
     "channel": "Bloomberg Television",

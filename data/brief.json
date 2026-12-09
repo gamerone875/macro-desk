@@ -1,50 +1,43 @@
 {
-  "narrative": "The market is currently navigating a volatile risk-off environment driven by a combination of cooling US labor data and significant regulatory and governance headwinds for the AI sector. Nvidia's delayed 10-Q filing and ongoing criminal and congressional probes have triggered a sharp sell-off in tech, weighing heavily on the Nasdaq and S&P 500. Investors are simultaneously grappling with a hawkish Federal Reserve, which is expected to hike rates by 25bps, and elevated 10-year Treasury yields above 5%. Geopolitical tensions, particularly regarding US-China chip export restrictions and Middle East instability, continue to complicate the macro outlook. Consequently, capital is rotating out of high-growth tech into defensive assets and fixed income as market participants reassess the sustainability of the AI trade.",
-  "regime": "risk-off",
+  "narrative": "Markets are staging a cautious rebound ahead of the impending Federal Reserve decision, with the Nasdaq and equal-weight S&P 500 leading the move as participation broadens. Macro data shows a mix of strong fundamentals and lingering price pressures, as US labor productivity surged at its fastest annual clip in six years while core PCE inflation remains sticky above the Fed's 2% target. Consumer spending and low unemployment continue to underpin economic activity, though retail earnings such as Lululemon highlight select consumer headwinds. Meanwhile, crude oil has tumbled approximately 20% since the last FOMC meeting, and higher fixed income yields are attracting investors seeking ballast against equity volatility. Overall sentiment remains mixed as traders brace for monetary policy guidance alongside key tech earnings from Broadcom and Adobe.",
+  "regime": "mixed",
   "assets": {
     "Nasdaq": {
-      "bias": "bearish",
-      "why": "The index is under significant pressure from the sharp decline in Nvidia and broader semiconductor stocks due to regulatory probes and export control concerns."
+      "bias": "bullish",
+      "why": "Anchors note the index gained about 1% as it attempted to rebound from recent tech-driven declines."
     },
     "S&P 500": {
-      "bias": "bearish",
-      "why": "Broad-based selling is occurring as investors rotate into defensive sectors and fixed income in response to cooling labor data and high interest rates."
+      "bias": "mixed",
+      "why": "Anchors report the index traded fractionally higher after two days of losses, with equal-weight outperforming cap-weighted tech."
     },
     "Gold": {
-      "bias": "bullish",
-      "why": "Gold is attracting safe-haven demand as investors hedge against market volatility and reassess the Fed's hawkish policy path."
+      "bias": "neutral",
+      "why": "Gold was not covered in the provided notes."
     },
     "Oil": {
       "bias": "bearish",
-      "why": "Prices are facing downward pressure due to broader macroeconomic growth concerns and potential for a 2027 supply surplus."
+      "why": "Anchors highlight that crude oil and gasoline prices have dropped roughly 20% since the prior FOMC meeting."
     }
   },
   "priced_in": [
-    "25bps Fed rate hike for the current week",
-    "Heightened volatility and regulatory risk for the AI and semiconductor sectors",
-    "Continued US-China tech decoupling and export restrictions",
-    "10-year Treasury yields remaining above 5.15%"
+    "Market expectations heavily centered on the upcoming Fed rate decision, with higher-for-longer policy rates debated",
+    "Higher cost of capital across corporate credit and tech valuations"
   ],
   "debates": [
-    "Whether the current cooling in labor data warrants a pause in the Fed's tightening cycle or if inflation remains the primary priority",
-    "The feasibility of a $1.5 trillion defense budget in the current political climate",
-    "Whether the AI sector's long-term growth potential outweighs the immediate governance and regulatory 'black cloud' over Nvidia"
+    "Fixed income providing attractive yield and essential portfolio ballast versus equity market volatility (Kelley Gerrity, Morgan Stanley)",
+    "AI infrastructure demand versus software monetization heading into earnings"
   ],
   "watch_next": [
-    "Federal Reserve interest rate decision (Wednesday)",
-    "Jensen Huang's testimony before the House Intelligence Committee (December 10)",
-    "US CPI data release (Thursday)",
-    "US government funding deadline (Friday)",
-    "Lutnick hearing (December 17)"
+    "Fed interest rate decision tomorrow at 2:00 PM ET",
+    "Fed Chair press conference tomorrow at 3:30 PM ET",
+    "Adobe earnings report tomorrow",
+    "Broadcom earnings report tomorrow",
+    "US existing home sales data tomorrow",
+    "US wholesale inventories data tomorrow"
   ],
-  "generated_at": "2026-12-07T06:46:39Z",
+  "generated_at": "2026-12-09T07:42:11Z",
   "based_on": [
-    "EjgaIZCdoT8",
-    "khQMGNArGMs",
-    "OzTtLkAU7xc",
-    "AIUgV1r6siI",
-    "o5hUxg-SWwQ",
-    "ntLl1_nFdbY"
+    "9X_i_9cXaaE"
   ],
-  "model": "gemini-3.1-flash-lite"
+  "model": "gemini-3.8-flash"
 }
