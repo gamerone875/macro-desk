@@ -1,5 +1,83 @@
 [
   {
+    "id": "sok0arkTPNo",
+    "title": "Congress Running Out of Time To Avert Shutdown",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-09T00:05:09Z",
+    "live": "none",
+    "minutes": 47.8,
+    "thumbnail": "https://i.ytimg.com/vi/sok0arkTPNo/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=sok0arkTPNo",
+    "notes": {
+      "headline": "Congress faces Friday deadline to avert government shutdown amid legislative impasse",
+      "summary": "Congress is racing to pass a stopgap funding bill to prevent a government shutdown by Friday, as the House and Senate remain divided on the legislative path forward. The House GOP favors a stopgap measure, while the Senate is pursuing a larger 'mega-bill' that includes defense and farm legislation. This uncertainty creates market risks, as a shutdown could disrupt government operations and delay critical fiscal decisions.",
+      "key_takeaways": [
+        "Congress is running out of time to pass a stopgap funding bill to avert a government shutdown by Friday.",
+        "House Republicans are pushing for a stopgap measure, while the Senate is aiming for a larger 'mega-bill' including the NDAA and a farm bill.",
+        "Disputes exist over Iran war funding, with the Pentagon requesting $50 billion versus Republican demands for $250-300 billion.",
+        "The DOJ is investigating Nvidia and Super Micro Computer over allegations of diverting advanced chips to China.",
+        "Former Senator Pat Toomey suggests a long-term shutdown is unlikely, though a short-term one remains possible."
+      ],
+      "macro": [
+        "Government shutdown risk is increasing as the Friday deadline approaches.",
+        "Fiscal policy is constrained by conflicting legislative agendas between the House and Senate.",
+        "Geopolitical tensions are impacting budget negotiations, specifically regarding Iran war funding.",
+        "The DOJ is investigating potential export control violations related to advanced chips."
+      ],
+      "priced_in": [
+        "Market participants are monitoring the legislative process for signs of a potential government shutdown.",
+        "Expectations for a stopgap measure to be passed by the House to avoid an immediate shutdown.",
+        "The market is awaiting the upcoming Fed rate decision."
+      ],
+      "fundamentals": [
+        "Nvidia and Super Micro Computer are under DOJ scrutiny regarding chip sales to China.",
+        "Defense spending remains a primary point of contention in budget negotiations.",
+        "Legislative priorities are split between House GOP focus on spending scrutiny and Senate omnibus goals."
+      ],
+      "assets": [
+        {
+          "asset": "Rates",
+          "bias": "mixed",
+          "view": "Government shutdown risks and the upcoming Fed decision are creating uncertainty for Treasury yields.",
+          "source": "anchors"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Pat Toomey",
+          "role": "Former Republican Senator from Pennsylvania",
+          "key_view": "A long-term government shutdown is unlikely, but a short-term one is possible."
+        },
+        {
+          "name": "Erik Wasson",
+          "role": "Bloomberg News Congressional Reporter",
+          "key_view": "The House and Senate are at odds over funding, with a shutdown possible if a deal isn't reached."
+        },
+        {
+          "name": "Kristen Hawn",
+          "role": "Democratic Strategist, ROKK Solutions",
+          "key_view": "Both parties want to avoid a shutdown, but legislative hurdles make a deal difficult."
+        },
+        {
+          "name": "Katie Frost",
+          "role": "Republican Strategist, Georgia Freedom Caucus",
+          "key_view": "House GOP is focused on avoiding 'mega-bills' and scrutinizing spending."
+        }
+      ],
+      "catalysts": [
+        "Friday deadline for government funding",
+        "Fed rate decision",
+        "Jensen Huang's testimony before the House Intelligence Committee"
+      ],
+      "sentiment": "mixed",
+      "covered_minutes": 48,
+      "partial": false
+    },
+    "model": "gemini-3.1-flash-lite",
+    "manual": true,
+    "processed_at": "2026-12-09T07:43:52Z"
+  },
+  {
     "id": "9X_i_9cXaaE",
     "title": "Stocks Rebound Ahead of Fed Decision as AI Concerns Persist",
     "channel": "Bloomberg Television",

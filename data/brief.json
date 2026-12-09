@@ -1,14 +1,14 @@
 {
-  "narrative": "Markets are staging a cautious rebound ahead of the impending Federal Reserve decision, with the Nasdaq and equal-weight S&P 500 leading the move as participation broadens. Macro data shows a mix of strong fundamentals and lingering price pressures, as US labor productivity surged at its fastest annual clip in six years while core PCE inflation remains sticky above the Fed's 2% target. Consumer spending and low unemployment continue to underpin economic activity, though retail earnings such as Lululemon highlight select consumer headwinds. Meanwhile, crude oil has tumbled approximately 20% since the last FOMC meeting, and higher fixed income yields are attracting investors seeking ballast against equity volatility. Overall sentiment remains mixed as traders brace for monetary policy guidance alongside key tech earnings from Broadcom and Adobe.",
+  "narrative": "Equities are staging a cautious rebound led by the Nasdaq and equal-weight S&P 500 as market participation broadens ahead of the Federal Reserve's interest rate decision. Macroeconomic data presents a contrasting backdrop, with US labor productivity jumping at its fastest clip in six years alongside falling unit labor costs, while core PCE inflation remains sticky above the 2% target. Fiscal uncertainty is rising simultaneously as Congress approaches a Friday deadline to avoid a government shutdown amid disagreements over spending and Iran war funding. In the tech sector, sentiment faces headwinds from DOJ investigations into Nvidia and Super Micro Computer over chip sales to China, even as fixed income gains appeal as a portfolio hedge. Meanwhile, crude oil remains under substantial pressure, having fallen roughly 20% since the prior FOMC meeting.",
   "regime": "mixed",
   "assets": {
     "Nasdaq": {
       "bias": "bullish",
-      "why": "Anchors note the index gained about 1% as it attempted to rebound from recent tech-driven declines."
+      "why": "Anchors reported the index gained about 1% as it attempted a rebound from recent tech-driven losses ahead of the Fed decision."
     },
     "S&P 500": {
       "bias": "mixed",
-      "why": "Anchors report the index traded fractionally higher after two days of losses, with equal-weight outperforming cap-weighted tech."
+      "why": "Anchors noted the index traded fractionally higher to recover from two days of declines, with equal-weight outperforming cap-weighted tech."
     },
     "Gold": {
       "bias": "neutral",
@@ -16,27 +16,30 @@
     },
     "Oil": {
       "bias": "bearish",
-      "why": "Anchors highlight that crude oil and gasoline prices have dropped roughly 20% since the prior FOMC meeting."
+      "why": "Anchors highlighted that crude oil and gasoline prices have dropped roughly 20% since the previous FOMC meeting."
     }
   },
   "priced_in": [
-    "Market expectations heavily centered on the upcoming Fed rate decision, with higher-for-longer policy rates debated",
-    "Higher cost of capital across corporate credit and tech valuations"
+    "The upcoming Fed rate decision and debate over a higher-for-longer policy rate environment",
+    "A higher cost of capital across corporate credit and tech valuations",
+    "Expectations for the House to pass a stopgap funding measure to avoid an immediate government shutdown"
   ],
   "debates": [
-    "Fixed income providing attractive yield and essential portfolio ballast versus equity market volatility (Kelley Gerrity, Morgan Stanley)",
-    "AI infrastructure demand versus software monetization heading into earnings"
+    "Likelihood and duration of a government shutdown, with former Senator Pat Toomey arguing a long-term shutdown is unlikely while a short-term one remains possible",
+    "House stopgap funding push versus the Senate omnibus mega-bill, including disputes over Iran war funding between the Pentagon's $50 billion request and GOP demands for $250-300 billion",
+    "AI infrastructure demand versus software monetization as corporate debt financing accelerates and DOJ scrutinizes chip diversions"
   ],
   "watch_next": [
     "Fed interest rate decision tomorrow at 2:00 PM ET",
     "Fed Chair press conference tomorrow at 3:30 PM ET",
-    "Adobe earnings report tomorrow",
-    "Broadcom earnings report tomorrow",
-    "US existing home sales data tomorrow",
-    "US wholesale inventories data tomorrow"
+    "Friday deadline for US government funding to avert a shutdown",
+    "Adobe and Broadcom earnings reports tomorrow",
+    "US existing home sales and wholesale inventories data tomorrow",
+    "Jensen Huang's testimony before the House Intelligence Committee"
   ],
-  "generated_at": "2026-12-09T07:42:11Z",
+  "generated_at": "2026-12-09T07:44:48Z",
   "based_on": [
+    "sok0arkTPNo",
     "9X_i_9cXaaE"
   ],
   "model": "gemini-3.8-flash"
