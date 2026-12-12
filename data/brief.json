@@ -1,14 +1,14 @@
 {
-  "narrative": "Equities are staging a cautious rebound led by the Nasdaq and equal-weight S&P 500 as market participation broadens ahead of the Federal Reserve's interest rate decision. Macroeconomic data presents a contrasting backdrop, with US labor productivity jumping at its fastest clip in six years alongside falling unit labor costs, while core PCE inflation remains sticky above the 2% target. Fiscal uncertainty is rising simultaneously as Congress approaches a Friday deadline to avoid a government shutdown amid disagreements over spending and Iran war funding. In the tech sector, sentiment faces headwinds from DOJ investigations into Nvidia and Super Micro Computer over chip sales to China, even as fixed income gains appeal as a portfolio hedge. Meanwhile, crude oil remains under substantial pressure, having fallen roughly 20% since the prior FOMC meeting.",
+  "narrative": "Markets are currently navigating a divergence between robust AI-driven tech performance and hawkish Federal Reserve rhetoric. While semiconductor stocks rallied on strong outlooks from Broadcom, broader market sentiment remains tempered by Fed Governor Waller's signal for 2-3 additional rate hikes in 2027. Energy markets are providing a tailwind for equities as Brent crude prices retreated sharply to August lows. Investors remain focused on the sustainability of AI capital expenditure returns amidst a high-rate environment. Geopolitical tensions, particularly regarding the Iran war, continue to act as a persistent risk factor.",
   "regime": "mixed",
   "assets": {
     "Nasdaq": {
       "bias": "bullish",
-      "why": "Anchors reported the index gained about 1% as it attempted a rebound from recent tech-driven losses ahead of the Fed decision."
+      "why": "The index rebounded 1.3% as semiconductor demand and Broadcom's raised revenue outlook offset concerns over higher-for-longer interest rates."
     },
     "S&P 500": {
-      "bias": "mixed",
-      "why": "Anchors noted the index traded fractionally higher to recover from two days of declines, with equal-weight outperforming cap-weighted tech."
+      "bias": "bullish",
+      "why": "The index held gains supported by mega-cap technology strength and lower energy input costs for the broader economy."
     },
     "Gold": {
       "bias": "neutral",
@@ -16,31 +16,27 @@
     },
     "Oil": {
       "bias": "bearish",
-      "why": "Anchors highlighted that crude oil and gasoline prices have dropped roughly 20% since the previous FOMC meeting."
+      "why": "Brent crude plunged 6.3% to $84.51 per barrel, reaching its lowest level since August due to shifting supply and demand expectations."
     }
   },
   "priced_in": [
-    "The upcoming Fed rate decision and debate over a higher-for-longer policy rate environment",
-    "A higher cost of capital across corporate credit and tech valuations",
-    "Expectations for the House to pass a stopgap funding measure to avoid an immediate government shutdown"
+    "75% probability of a January Fed rate hike",
+    "Three total rate increases throughout 2027",
+    "Decelerating earnings growth rates across the AI infrastructure sector"
   ],
   "debates": [
-    "Likelihood and duration of a government shutdown, with former Senator Pat Toomey arguing a long-term shutdown is unlikely while a short-term one remains possible",
-    "House stopgap funding push versus the Senate omnibus mega-bill, including disputes over Iran war funding between the Pentagon's $50 billion request and GOP demands for $250-300 billion",
-    "AI infrastructure demand versus software monetization as corporate debt financing accelerates and DOJ scrutinizes chip diversions"
+    "Sustainability of AI capital expenditure and infrastructure build-out returns",
+    "Impact of Nvidia retaining ownership of hardware versus traditional cloud provider models"
   ],
   "watch_next": [
-    "Fed interest rate decision tomorrow at 2:00 PM ET",
-    "Fed Chair press conference tomorrow at 3:30 PM ET",
-    "Friday deadline for US government funding to avert a shutdown",
-    "Adobe and Broadcom earnings reports tomorrow",
-    "US existing home sales and wholesale inventories data tomorrow",
-    "Jensen Huang's testimony before the House Intelligence Committee"
+    "Central bank decisions from ECB, BOE, and BOJ (next week)",
+    "US retail sales and PPI inflation reports",
+    "G20 summit in Miami",
+    "Corporate earnings from Nike, Micron, and Oracle"
   ],
-  "generated_at": "2026-12-09T07:44:48Z",
+  "generated_at": "2026-12-12T15:17:19Z",
   "based_on": [
-    "sok0arkTPNo",
-    "9X_i_9cXaaE"
+    "lgAbTpDiulw"
   ],
-  "model": "gemini-3.8-flash"
+  "model": "gemini-3.1-flash-lite"
 }

@@ -1,5 +1,110 @@
 [
   {
+    "id": "lgAbTpDiulw",
+    "title": "AI Stocks Rebound as Oil Prices Retreat",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-11T23:05:27Z",
+    "live": "none",
+    "minutes": 88.7,
+    "thumbnail": "https://i.ytimg.com/vi/lgAbTpDiulw/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=lgAbTpDiulw",
+    "notes": {
+      "headline": "AI stocks rebound and S&P 500 holds gains as oil prices retreat sharply",
+      "summary": "Major US indices rebounded, led by a 1.3% advance in the Nasdaq 100 and a 0.3% gain in the S&P 500, supported by strength in AI and semiconductor equities. Meanwhile, crude oil slumped to its lowest levels since August, with Brent tumbling 6.3% to $84.51 per barrel, providing tailwinds to fuel-sensitive sectors like airlines. Sentiment remained cautious as investors weighed hawkish Federal Reserve remarks, including Governor Waller signaling potential future hikes, against concerns over decelerating AI earnings growth. Attention now turns to a heavy slate of upcoming central bank decisions and key US macro data.",
+      "key_takeaways": [
+        "Nasdaq 100 rose 1.3% and S&P 500 gained 0.3%, led by a rally in AI and semiconductor shares.",
+        "Brent crude plunged 6.3% to $84.51 per barrel, trading at its lowest levels since August.",
+        "Fed Governor Waller signaled the potential need for 2-3 additional rate hikes in 2027, lifting January hike odds to 75%.",
+        "Broadcom lifted its 2027 AI semiconductor outlook to $125 billion, but Dell, RH, and GameStop saw steep share drops.",
+        "Investors are tracking potential deceleration in AI capital expenditure and infrastructure build-out returns.",
+        "The US 2-year Treasury yield held near 4.759% ahead of key central bank policy decisions."
+      ],
+      "macro": [
+        "Fed Governor Waller indicated rates may need to be raised 2-3 more times in 2027 as a robust economy keeps core prices elevated.",
+        "Emerging markets remain acutely vulnerable to US interest-rate trajectory and Fed policy shifts.",
+        "Geopolitical concerns, including the Iran war, continue to influence broader risk appetite.",
+        "Global growth remains resilient, but persistent inflation pressures limit central bank easing room."
+      ],
+      "priced_in": [
+        "A 75% probability of a January Fed rate hike, up from 70% prior to recent official comments.",
+        "Market pricing in three rate increases across 2027.",
+        "Anticipation of decelerating earnings growth rates across the AI infrastructure sector."
+      ],
+      "fundamentals": [
+        "Broadcom reported strong earnings and raised its 2027 AI semiconductor revenue outlook to $125 billion.",
+        "Semiconductor index climbed over 4% amid renewed demand for AI hardware.",
+        "Lower jet fuel prices are bolstering airline margins and potential flight capacity.",
+        "Dell dropped nearly 9% after Nvidia moved to retain ownership of hardware supplied to overseas cloud providers.",
+        "RH dropped over 22% on weak Q3 revenue and lowered guidance; GameStop slid 17.6% on a 600-million share offering filing."
+      ],
+      "assets": [
+        {
+          "asset": "Nasdaq 100",
+          "bias": "bullish",
+          "view": "Rebounded 1.3% as tech and semiconductor names rallied, offsetting higher-for-longer rate rhetoric.",
+          "source": "anchors"
+        },
+        {
+          "asset": "S&P 500",
+          "bias": "bullish",
+          "view": "Finished higher, supported by mega-cap technology and lower energy input costs.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Oil",
+          "bias": "bearish",
+          "view": "Brent crude tumbled 6.3% to $84.51/bbl, hitting its lowest level since August on shifting supply/demand expectations.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Rates",
+          "bias": "neutral",
+          "view": "The US 2-year yield held near 4.759% as markets digested hawkish commentary from Fed Governor Waller.",
+          "source": "anchors"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Olga Bitel",
+          "role": "Chief Investment Strategist, William Blair Investment Management",
+          "key_view": "The market is rightly uncomfortable with expectations that AI infrastructure build-out earnings growth will decelerate."
+        },
+        {
+          "name": "Veronica Willis",
+          "role": "Global Asset Allocation Strategist, Wells Fargo Investment Institute",
+          "key_view": "Expects three rate hikes in 2027 given the Federal Reserve's unwavering commitment to reach 2% inflation."
+        },
+        {
+          "name": "Ananya Lodaya",
+          "role": "International Equities Portfolio Manager, Invesco",
+          "key_view": "Volatility is inevitable, making quality compounders in healthcare attractive while emerging markets face headwinds from Fed rates."
+        },
+        {
+          "name": "Jacob DeWitte",
+          "role": "CEO, Oklo Inc.",
+          "key_view": "Highlighted the commercial expansion and long-term necessity of advanced nuclear waste storage solutions."
+        },
+        {
+          "name": "Rod Baltzer",
+          "role": "CEO, Deep Isolation",
+          "key_view": "Emphasized the viability and safety of deep geological borehole technology for nuclear waste disposal."
+        }
+      ],
+      "catalysts": [
+        "Central bank rate decisions from the ECB, BOE, and BOJ next week",
+        "US retail sales and PPI inflation reports",
+        "G20 summit in Miami",
+        "Upcoming corporate earnings from Nike, Micron, and Oracle"
+      ],
+      "sentiment": "mixed",
+      "covered_minutes": 89,
+      "partial": false
+    },
+    "model": "gemini-3.8-flash",
+    "manual": true,
+    "processed_at": "2026-12-12T15:17:16Z"
+  },
+  {
     "id": "sok0arkTPNo",
     "title": "Congress Running Out of Time To Avert Shutdown",
     "channel": "Bloomberg Television",
