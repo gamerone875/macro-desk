@@ -1,5 +1,85 @@
 [
   {
+    "id": "yI6NRbrG-KY",
+    "title": "Lawmakers Race to Beat Funding Deadline",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-11T23:53:59Z",
+    "live": "none",
+    "minutes": 47.9,
+    "thumbnail": "https://i.ytimg.com/vi/yI6NRbrG-KY/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=yI6NRbrG-KY",
+    "notes": {
+      "headline": "US lawmakers race to avert shutdown as energy markets weigh supply and geopolitics",
+      "summary": "US lawmakers are racing to pass a spending package to avert an imminent government shutdown, while markets navigate cross-currents in geopolitics and energy supply. President Trump announced a temporary holiday ceasefire between Russia and Ukraine, even as concerns around US-China tech security persist. In commodities, US Energy Secretary Chris Wright noted that global oil supply is returning toward pre-crisis levels with US forces securing the Strait of Hormuz. Energy markets are balancing Middle East risks against expanding supply and expected refinery recoveries.",
+      "key_takeaways": [
+        "US Senate is racing to pass a spending package to beat the government funding deadline.",
+        "Global oil supply is returning near pre-crisis levels, and the US military is actively securing transit through the Strait of Hormuz.",
+        "Brent crude has slipped below $85/bbl amid supply expansion and broader demand concerns.",
+        "President Trump announced a holiday ceasefire between Russia and Ukraine, though durability remains uncertain.",
+        "Administration plans to expedite energy infrastructure permitting, with electricity prices projected to drop 5% in coming weeks.",
+        "US-China tensions remain elevated over trade commitments and critical technology security."
+      ],
+      "macro": [
+        "Fiscal: US government shutdown deadline is imminent as lawmakers negotiate funding.",
+        "Geopolitics: Russia-Ukraine holiday ceasefire proposed; US military ensuring oil transit in the Strait of Hormuz; US-China tech tensions elevated.",
+        "Regulatory: New administration plans to expedite permitting for pipelines, transmission lines, and other energy infrastructure.",
+        "Cybersecurity: Elevated concerns regarding foreign threats to critical US technologies and infrastructure."
+      ],
+      "priced_in": [
+        "Resolution to the US government shutdown is broadly anticipated.",
+        "Electricity prices expected to decline by 5% in the near term.",
+        "Continued US military protection over Persian Gulf energy transit routes."
+      ],
+      "fundamentals": [
+        "Brent crude dropped below $85/bbl due to recovering global supplies and demand concerns.",
+        "Refinery capacity remains a crucial bottleneck for retail fuels, but output is recovering.",
+        "Technology sector faces ongoing scrutiny over advanced semiconductors and AI security risks."
+      ],
+      "assets": [
+        {
+          "asset": "Oil",
+          "bias": "mixed",
+          "view": "Prices face downward pressure toward August lows from increasing supply, but remain sensitive to Middle East disruptions.",
+          "source": "anchors"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Josh Wingrove",
+          "role": "Bloomberg News",
+          "key_view": "The US government remains concerned about China's adherence to trade agreements and critical tech security."
+        },
+        {
+          "name": "Denys Sienik",
+          "role": "Charge d'Affaires, Embassy of Ukraine",
+          "key_view": "Ukraine supports the proposed ceasefire framework but maintains skepticism regarding Russia's intentions."
+        },
+        {
+          "name": "Karen Gibson",
+          "role": "Retired Lieutenant General, Former Deputy Director of National Intelligence",
+          "key_view": "Robust counter-intelligence measures are required to defend sensitive US technologies from foreign adversaries."
+        },
+        {
+          "name": "Chris Wright",
+          "role": "US Secretary of Energy",
+          "key_view": "US military operations are securing the Strait of Hormuz, and energy prices should trend lower as refinery output and infrastructure improve."
+        }
+      ],
+      "catalysts": [
+        "US government funding deadline",
+        "Holiday ceasefire dates (Dec 31-Jan 2, Jan 6-Jan 8)",
+        "January 1: Projected decline in electricity prices",
+        "G20 Summit in Miami"
+      ],
+      "sentiment": "mixed",
+      "covered_minutes": 48,
+      "partial": false
+    },
+    "model": "gemini-3.8-flash",
+    "manual": true,
+    "processed_at": "2026-12-12T15:20:56Z"
+  },
+  {
     "id": "lgAbTpDiulw",
     "title": "AI Stocks Rebound as Oil Prices Retreat",
     "channel": "Bloomberg Television",
